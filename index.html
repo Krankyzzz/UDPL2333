@@ -259,7 +259,7 @@ a.gchip{text-decoration:none;display:inline-block}
    The quiz (Google Form link and open/close times) is set up in the QUIZZES list further down.
    ============================================================ */
 const COURSE = {
-  lecturer: "Gs. Ts. Khairul Rizuan Suliman",
+  lecturer: "Gs. Ts. Khairul Rizuan bin Suliman",
   trimester: "Trimester 2, Year 2",
   credit: "3 credit hours",
   type: "Major course",
@@ -341,7 +341,7 @@ const WEEKLY = {
 };
 const ASSESSMENTS = [
   { name:"Assignment", due:"TBA", note:"",
-    q:[{t:"Assignment questions", u:"materials/Assignment_Guidelines.pdf", s:"PDF"}],
+    q:[{t:"Assignment questions", u:"", s:"PDF"}],
     r:[{t:"Assignment marking rubric", u:"materials/Assignment_Rubric.pdf", s:"PDF"}] },
   { name:"Test", due:"TBA", note:"",
     q:[{t:"Test paper / sample questions", u:"", s:"PDF"}],
@@ -633,17 +633,34 @@ $("assessList").innerHTML = ASSESSMENTS.map(a => `
     $("topList").innerHTML = list.length ? list.slice(0,4).map(it => `<a href="${esc(it.u)}"${ext(it.u)}><small>${esc(meta(it))}</small><b>${esc(it.t)}</b></a>`).join("")
       : '<p class="soon">Live headlines are unavailable right now.</p>';
   }
+  const get = async (url, ms) => { const c = new AbortController(), t = setTimeout(() => c.abort(), ms || 9000);
+    try{ const r = await fetch(url, {signal:c.signal}); if(!r.ok) throw new Error("http " + r.status); return r; } finally{ clearTimeout(t); } };
+  const gnews = f => f.rss || ("https://news.google.com/rss/search?q=" + encodeURIComponent(f.q + " when:14d") + "&hl=en-MY&gl=MY&ceid=MY:en");
+  const norm = (f, t, link, pub, src, img) => { const m = t.match(/^(.*) - ([^-]+)$/), g = m && !f.rss;
+    return { cat:f.cat, t:g ? m[1] : t, src:src || (g ? m[2] : "News"), d:pub, u:link, img:img || "" }; };
+  async function viaJson(f){   // fallback 1: rss2json
+    const j = await (await get("https://api.rss2json.com/v1/api.json?rss_url=" + encodeURIComponent(gnews(f)))).json();
+    if(j.status !== "ok" || !j.items.length) throw new Error("rss2json");
+    return j.items.slice(0,4).map(x => norm(f, x.title, x.link, (x.pubDate || "").replace(" ","T") + "Z", f.rss ? (j.feed && j.feed.title) : "",
+      x.thumbnail || (x.enclosure && /image/.test(x.enclosure.type || "") ? x.enclosure.link : "")));
+  }
+  async function viaProxy(f){  // fallback 2: allorigins proxy + our own XML reading
+    const xml = new DOMParser().parseFromString(await (await get("https://api.allorigins.win/raw?url=" + encodeURIComponent(gnews(f)))).text(), "text/xml");
+    const its = [...xml.querySelectorAll("item")].slice(0,4); if(!its.length) throw new Error("proxy");
+    return its.map(it => { const g = n => { const e = it.querySelector(n); return e ? e.textContent : ""; }, dt = new Date(g("pubDate"));
+      return norm(f, g("title"), g("link"), isNaN(dt) ? "" : dt.toISOString(), g("source"), ""); });
+  }
   async function live(){
-    const KEY = "hl-cache-v2";
+    const cats = [...new Set(LIVE_FEEDS.map(f => f.cat))];
+    // 1. news.json from your repo (refreshed every 3 hours by the GitHub Action)
+    try{ const j = await (await get("news.json", 6000)).json(), items = j.items || [];
+      const newest = Math.max(...items.map(i => +new Date(i.d) || 0));
+      if(items.length && Date.now() - newest < 10 * 864e5) return cats.map(c => items.filter(i => i.cat === c)); }catch(_){}
+    // 2. recent copy saved in this browser
+    const KEY = "hl-cache-v3";
     try{ const c = JSON.parse(localStorage.getItem(KEY)); if(c && Date.now() - c.t < 3*3600e3 && c.groups.some(g => g.length)) return c.groups; }catch(_){}
-    const res = await Promise.allSettled(LIVE_FEEDS.map(async f => {
-      const rss = f.rss || ("https://news.google.com/rss/search?q=" + encodeURIComponent(f.q + " when:14d") + "&hl=en-MY&gl=MY&ceid=MY:en");
-      const j = await (await fetch("https://api.rss2json.com/v1/api.json?rss_url=" + encodeURIComponent(rss))).json();
-      if(j.status !== "ok") throw new Error("feed");
-      return j.items.slice(0,4).map(x => { const m = x.title.match(/^(.*) - ([^-]+)$/);
-        const im = x.thumbnail || (x.enclosure && /image/.test(x.enclosure.type || "") ? x.enclosure.link : "");
-        return { cat:f.cat, t:m && !f.rss ? m[1] : x.title, src:m && !f.rss ? m[2] : (j.feed && j.feed.title) || "News", d:(x.pubDate || "").replace(" ","T") + "Z", u:x.link, img:im || "" }; });
-    }));
+    // 3. ask the free services directly (rss2json, then a proxy)
+    const res = await Promise.allSettled(LIVE_FEEDS.map(async f => { try{ return await viaJson(f); }catch(_){ return await viaProxy(f); } }));
     const groups = res.map(r => r.status === "fulfilled" ? r.value : []);
     if(groups.some(g => g.length)) try{ localStorage.setItem(KEY, JSON.stringify({t:Date.now(), groups})); }catch(_){}
     return groups;
@@ -687,7 +704,7 @@ $("assessList").innerHTML = ASSESSMENTS.map(a => `
   if(PHOTOS.on) photos().then(p => { stock = p; build(); }).catch(() => {});
   if(!LIVE_ON){ top([]); return; }
   live().then(groups => {
-    const all = groups.flat().sort((a,b) => new Date(b.d) - new Date(a.d));
+    const dup = new Set(), all = groups.flat().sort((a,b) => new Date(b.d) - new Date(a.d)).filter(x => { const k = x.t.toLowerCase(); return dup.has(k) ? false : dup.add(k); });
     top(all);
     const mix = []; for(let i = 0; mix.length < 12 && groups.some(g => i < g.length); i++) groups.forEach(g => { if(g[i]) mix.push(g[i]); });
     const seen = new Set(); items = HIGHLIGHTS.concat(mix.filter(m => { const k = m.t.toLowerCase(); return seen.has(k) ? false : seen.add(k); })).slice(0, MAX_SLIDES);
