@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:05:16Z",
+ "updated": "2026-12-09T15:51:12Z",
  "items": [
   {
    "cat": "News",
@@ -11,26 +11,10 @@
   },
   {
    "cat": "News",
-   "t": "Structure and agency in governing mobility-as-a-service transitions: institutional change analysis of the Beijing MaaS Platform initiative",
-   "src": "Nature",
-   "d": "2026-12-03T12:55:36Z",
-   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zQWxjWFhlMGdqMU9sekRCVEdWMGF5NGw4SGMyY3lOUFdacE93MWRXcGFJNS12ZFFmSXd1QUNOd1VKdVZZTzdoWkJLUFJ0TS1ncEwwQ19qb2tTNnE2ejNv?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "News",
    "t": "Debate: The decisions, data and leadership needed for urban transport change",
    "src": "New Civil Engineer",
    "d": "2026-11-26T08:00:00Z",
    "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLY2JRc2l5aVRiaFZGSG5qalpPdDJheTlyRDFpRWpnMWRJdU1LZ3ZMdWRuTWdHU1h1SWpQT1A2VE5xekRCWWx2VkcyTEVJb25kV1VlZA?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "News",
-   "t": "Port Vila Advances Plans for Sustainable, Inclusive and Resilient Urban Mobility for All",
-   "src": "Global Green Growth Institute",
-   "d": "2026-11-25T08:00:00Z",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObUhHLTVnenNUSDRJbkY5X3ZxZDBUbk5Vd19tenJFZWIyUmI2c3JCZXFCOUxDT3hUX1NmRnQwZXFRb3NtSEkzNHlidHZabWhDSWIzSW42YXo3ZS1Mc0V0NzFsbzVqY1N4ejVzUm9qWlo2QjQ2MGttbzJ6N3I1Um1LVVlfTndHZktaTUZ3WGpmV3duaVZwMGg5d05HeGVPWXFQU05yWFU1RVA?oc=5",
    "img": ""
   },
   {
@@ -50,19 +34,75 @@
    "img": ""
   },
   {
+   "cat": "News",
+   "t": "EIT Urban Mobility Market Dialogue explores how cities can make better use of mobility data and AI",
+   "src": "eunewsletter.eu",
+   "d": "2026-12-02T15:22:36Z",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUnJTZzNRUkFLR21hdkMzN1J6Zm5QNE53VnpDcjg4bDhhcklqMjdTRFhjLVNoblZ5VkdIeXhycm9vWkJaMmdmTUU4QV9DNU84QlZpV183Nm1QaWRRa1VuZF9FX0VQQWQxSElWSTdtei11MHI0c2RwWWpWelFKZ3pPT0Q5NGdiVlJxQkRxT0s0elhOQkloTDR4ZlNLZnVENFJkcmU1aFlocWxPNnUzUVdIUzYxMWlWTVVUX0ZXOWxRNkM?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "News",
+   "t": "Navigate Mobility 2027: Urban Passenger Mobility Conference - Future Transport-News",
+   "src": "Future Transport-News",
+   "d": "2026-12-09T11:34:14Z",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMWRSS1VVVHA0RmhQMnlxOWRDRVNNS2VCYjN3NzdiSE8xWmsxTTVPdERueHNUWUk3QTY5RVdKYmhZNzd5Tk91TWdPeHI5YkN2YVhiZTZ2NzhMaHBKblV2UUMwcjJCZFRIcl9iSEFCS2pEbnRTS1ZNRmJFaFowNmpnNE5VVFZNUXJHby1BQzFZNzVxODFCU3JVdm5qWXNPU1dwNGdlbi1kZW5TOHFPNWc?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Malaysia",
+   "t": "Hannah calls for more public transport exposure for children",
+   "src": "The Sun Malaysia",
+   "d": "2026-12-03T05:02:58Z",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2ODFqMVZVSnY3M2pSN0V4TmdIQjVkZDktX0g2MFcxM1FFeTI1WU9OaWE1MjFoUjdVdDQ4TjR1d2FkNG5iWDliUEJMRHRyOHEwTkY1U2V2WnBYMVd5UFFnenJmMXpFLVNxeTNYTS1FMk5XeC0xUTNWVU1yd21EUQ?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Malaysia",
+   "t": "Traffic dispersal, public transport systems in JB to be rolled out before RTS Link starts, says Transport Ministry",
+   "src": "The Star",
+   "d": "2026-12-08T08:50:00Z",
+   "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQ0ZtMk9yTjBNVFhSRGE4elpfem1GZnhUY29jdk5KZ1F6eUJ2Wm9ONGR0Z1F1dEZqRUZDaFNqMjJDenNiYWp4U0N6Tmk0Vl9FT2c0N2RTOFVhd1NyT1Z4R09hRkk4UC1DQ0kzWVlfaERNM1VLVkFkVDI1X2NJUjBTUGhreEZLMWdlOUNmSDRfbEVEeDhpQmp1TlVmcVJSYld3NWh3cElsSkdpWkdnNFFZMmxDcnFCZmdlRlRuVkJsNTU1UGpORzQxRmJqZWtlbkJfR2JNNWZrT0hDX1pFR29HLVhxb0M2dFVXT1pkNTZ2LWRoNFFT?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Malaysia",
+   "t": "ECRL tickets on sale from Saturday, commercial operations to begin on Dec 12",
+   "src": "The Edge Malaysia",
+   "d": "2026-12-03T03:40:14Z",
+   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE12VjFVdXlFUE5oZGwyXzlXb1RaaC1xeGlzQ1plUVNvWFFFWGRuRWVSZXMwVUlZcUlaYTRUX3NfaC1LRF9rV1lMcUxBd2U5Y2pV?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Malaysia",
+   "t": "Teaching children to navigate public transport independently",
+   "src": "The Sun Malaysia",
+   "d": "2026-12-08T01:04:20Z",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeG1QU2ItYkY4UV9CdHdNeEVqazVHenJLTXNvRTJPMElLQmRuS1p2Z29wd1Vpc0c5b0tuYjFtcUNWZXM4T3RCeHhnNFhjOXRXd3Eyc3pBRHlwM1ZQV2dIeFdrUG45Tl9QeWt2cHhSVG9KTkVWSndQQVZfNmhQTzJYTHI4MFpSMVd0di0zcGk4SUE?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Malaysia",
+   "t": "Langkawi set for new ferry service, direct global flights",
+   "src": "The Malaysian Reserve",
+   "d": "2026-12-09T10:19:02Z",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT3B3RjUzVURLN3dVeE40bFQyallhZU9BaERMcjM3VjRtTXdWVkgwVXh5WWg1ZnJNX1h1bGd4bnNsN2tCQVJ1MkF1X3NVYWJmY09vTkwybkFSOGJaa2l2RTBjTW12LUJ5eDdVcHFkeDJieHYybGFieDhGdVdTRk9HS3pjLW1jRXpzbW1JYnBTTW9jQ2tUQ3NvN1c5T054cS00aGRN?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Malaysia",
+   "t": "Transport projects meet obstacles",
+   "src": "Free Malaysia Today",
+   "d": "2026-12-04T01:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcE02cm5oVExFbzZhSzVDMHR4c2FBOGpsRjhld3JEWmg5TzJiOUxCcVE1cHhUVzVqN2FxNEh6OUs1Z1N2WjlkYTJ2ekNtQ0RJc2t0RTJyOGViODZDZk1CdEZua0lTVmV5aWRHQVo2ZVhTOWlYbW1YY0o2TGpSczRHQW1RQ29BQ3JBdmtENWJhMnlfdU8xRkNSeGo0QQ?oc=5",
+   "img": ""
+  },
+  {
    "cat": "Research",
    "t": "Researchers quantify hidden costs of public transit fare evasion",
    "src": "Cornell Chronicle",
    "d": "2026-12-07T18:39:06Z",
    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0xNT2IyYW5ua28tUWVUMWtNdW9WUGgzbjNRXy1XdlNlMkJzcE9Val9Dd0tURG8xVkprWE16TWpoZDUxemQ3REJ0aExVT1lodDFsci1sM3RiVU41ektZNndyUmc2aVZMYm9JVmtmS1ZuMjdTa3VTWkhkSDlieng2NlZrb0RYRzk2V2JqUk04Nm9VZXNKbjNhbnJNWmw5QkdhS3NPZA?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Research",
-   "t": "UC Davis and University of Nairobi Sign Agreement to Advance Transportation Research and Education",
-   "src": "UC Davis",
-   "d": "2026-12-04T18:46:37Z",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU0ZyWE1KVUNzOElyYkJTRTVKY01YNThVM3RtODM1YjFqejZpY1o0QW9JSlNROGZVOGNRSEhOUHdZWTUySFpiOVZLWlEtQXdHNUZQeFc4SzRtTGxxYnFXWGxiSlUwdEQ1MlRqQzk4RjZSSXhxTGpBRU53aV93UHZ4LTRLS2VDUmVuOGs4eDhwemFHWUR0TFdIT2xzTzVQOXVDWDJreHBQeVo2NkVXYndMTDcxMDJVUG9tWHR5dlJ3?oc=5",
    "img": ""
   },
   {
@@ -83,18 +123,26 @@
   },
   {
    "cat": "Research",
-   "t": "NLR Explores Ethanol’s Potential in the Growing Marine Fuel Market",
-   "src": "nlr.gov",
-   "d": "2026-12-02T16:43:11Z",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOVBCaEV1UExhUzNOZ05CbF96b0s0c0cyaHBqakJrZlpFcXBQS3Y4UWFiQUFrQkl5RmhsQmEyMGRwclZoeGZDUmJDNlVqbVFZM3NzUUU5VmJ4U1l1bXJGQUNicUxjcV9RTEtZa1o2ZTdjRFZlY3NCSUMzbm4wTUVOaTNfQzNQVGcySHBJOHpMUHZPRlRqVnpoLTdLbjZUWVl6NTlXTklPdVRfWHN0WGQw?oc=5",
+   "t": "New UK freight simulation framework reveals hidden risks in fleet electrification",
+   "src": "Tech Xplore",
+   "d": "2026-12-07T16:30:01Z",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQzFJUDVKV01fVXNNVG54VXdIM0Q1NEU3cTI1Q01vVFMzeXhqaEpDR1BfSnUxVGVKRW81bFNKdDA0THRIem5UTG5CaVFENklEbm9YSVlRbmZiaTFNaTRQeHAtYU5uSjRsZVUzM2sySmpUaFZpYXVKQWZyVTVhZmhJWE5sSk9oRnc?oc=5",
    "img": ""
   },
   {
    "cat": "Research",
-   "t": "Neighborhood Housing and Transportation Vulnerability Linked to Faster Glaucoma Visual Field Loss",
-   "src": "AJMC",
-   "d": "2026-11-25T08:00:00Z",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc2I3cnh4c0NpNXQxUDhWLUJacTlFMzhNU012VEZMN1R5S1FyTElndkE2N21rRk15YThHSUVNbmtudldrei1XRXNXaFlOUHZFSUtnclpZTEpCM0pLbnNrODhwYjFQcWhteG1aSFctcXFRcC1YTlpfUlhDZFBXdndPdFJMd2phMkdCeVY4ZU5XQ21jcF9Sb25tQmF4U2tYVk5UWXcyQlBpWEYzWWMwZVJUZHdFWnJ0TUxsWmEyOWZBRkk?oc=5",
+   "t": "Study Finds Synchronized Check-In and Security Screening Raises Air Passengers' Propensity to Use UAM Airport Shuttles - Avi-Go",
+   "src": "Avi-Go",
+   "d": "2026-12-04T16:51:53Z",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOYm5tWVplemF6VHdmT2pscGlDWjNFcTJuc1AxTzhwNnp0bGFlQWhHcWNkM1pmdE9SM0VmMWVySFBtaTVyc1hyQk5FbjVlUlI5ZlZQVWVyT0JrSEFzTWE3OWdUMGxCekpsRTlJNmVVbi1VMXc?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Research",
+   "t": "Mass transit - Finance, Funding, Infrastructure",
+   "src": "Britannica",
+   "d": "2026-11-26T08:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vd3pPY0NFOG8zeUtTSHV0blZHenI1NTkwUlkyUmhReUxHdU5HWE1CYkM3WUxmSDRMWENza2NFRlZkR3NFQktxVll4ejQ4NjA3QXZUb2lwMVhQV2o1SFVwaXJ1WlF4cTNYRHVKTTE0SHcwMHNz?oc=5",
    "img": ""
   }
  ]
