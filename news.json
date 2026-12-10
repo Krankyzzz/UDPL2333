@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:51:12Z",
+ "updated": "2026-12-10T07:18:18Z",
  "items": [
   {
    "cat": "News",
@@ -27,18 +27,18 @@
   },
   {
    "cat": "News",
-   "t": "Governing the Southern Urban Century",
-   "src": "ORF Middle East",
-   "d": "2026-11-26T07:41:54Z",
-   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtTFBHbUhWMHJuZGF2UmNJUHNvY0tjby1fLXcwN1E2VkJ4c0p2NVJwZW1oM3JFZnp0Z0VIdkRQOFRaSjFpekZZQzU3NEZldU94Vjh5c1BZSzIwSzB3S3owNjJVbzFKQ3VqZktYY2NsOE5RUkxTaEZR?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "News",
    "t": "EIT Urban Mobility Market Dialogue explores how cities can make better use of mobility data and AI",
    "src": "eunewsletter.eu",
    "d": "2026-12-02T15:22:36Z",
    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUnJTZzNRUkFLR21hdkMzN1J6Zm5QNE53VnpDcjg4bDhhcklqMjdTRFhjLVNoblZ5VkdIeXhycm9vWkJaMmdmTUU4QV9DNU84QlZpV183Nm1QaWRRa1VuZF9FX0VQQWQxSElWSTdtei11MHI0c2RwWWpWelFKZ3pPT0Q5NGdiVlJxQkRxT0s0elhOQkloTDR4ZlNLZnVENFJkcmU1aFlocWxPNnUzUVdIUzYxMWlWTVVUX0ZXOWxRNkM?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "News",
+   "t": "ESA and Rome transport operator explore satellite data for sustainable urban mobility",
+   "src": "Tech Review Africa",
+   "d": "2026-12-10T01:09:06Z",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObHVRM0t6ZjhNS1ZkNmpxemMtdGc3bVhtamFGM1Jic2MwOGpEU3hQckxSdW80SWVGSlhhc2tMaHd3XzJ6UnZicV93M0tUbGgwOFI5a1p2a1ZLYUpyOENYMGNqTEh6bGNTZXJ2YnFUNVJadVpOcFJIVXp6ZTZPZHdmYTgtb0V3SzktWGpvRlJfd2pDZmY2QTFwd0d0eUdpbUcwTFBnbjJqdFROMkt4Ni1ZTVN0cExmbEsxX1d1ak9pR2FyUQ?oc=5",
    "img": ""
   },
   {
@@ -51,10 +51,10 @@
   },
   {
    "cat": "Malaysia",
-   "t": "Hannah calls for more public transport exposure for children",
+   "t": "Teaching children to navigate public transport independently",
    "src": "The Sun Malaysia",
-   "d": "2026-12-03T05:02:58Z",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2ODFqMVZVSnY3M2pSN0V4TmdIQjVkZDktX0g2MFcxM1FFeTI1WU9OaWE1MjFoUjdVdDQ4TjR1d2FkNG5iWDliUEJMRHRyOHEwTkY1U2V2WnBYMVd5UFFnenJmMXpFLVNxeTNYTS1FMk5XeC0xUTNWVU1yd21EUQ?oc=5",
+   "d": "2026-12-08T01:04:20Z",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeG1QU2ItYkY4UV9CdHdNeEVqazVHenJLTXNvRTJPMElLQmRuS1p2Z29wd1Vpc0c5b0tuYjFtcUNWZXM4T3RCeHhnNFhjOXRXd3Eyc3pBRHlwM1ZQV2dIeFdrUG45Tl9QeWt2cHhSVG9KTkVWSndQQVZfNmhQTzJYTHI4MFpSMVd0di0zcGk4SUE?oc=5",
    "img": ""
   },
   {
@@ -75,14 +75,6 @@
   },
   {
    "cat": "Malaysia",
-   "t": "Teaching children to navigate public transport independently",
-   "src": "The Sun Malaysia",
-   "d": "2026-12-08T01:04:20Z",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeG1QU2ItYkY4UV9CdHdNeEVqazVHenJLTXNvRTJPMElLQmRuS1p2Z29wd1Vpc0c5b0tuYjFtcUNWZXM4T3RCeHhnNFhjOXRXd3Eyc3pBRHlwM1ZQV2dIeFdrUG45Tl9QeWt2cHhSVG9KTkVWSndQQVZfNmhQTzJYTHI4MFpSMVd0di0zcGk4SUE?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Malaysia",
    "t": "Langkawi set for new ferry service, direct global flights",
    "src": "The Malaysian Reserve",
    "d": "2026-12-09T10:19:02Z",
@@ -95,6 +87,14 @@
    "src": "Free Malaysia Today",
    "d": "2026-12-04T01:00:00Z",
    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcE02cm5oVExFbzZhSzVDMHR4c2FBOGpsRjhld3JEWmg5TzJiOUxCcVE1cHhUVzVqN2FxNEh6OUs1Z1N2WjlkYTJ2ekNtQ0RJc2t0RTJyOGViODZDZk1CdEZua0lTVmV5aWRHQVo2ZVhTOWlYbW1YY0o2TGpSczRHQW1RQ29BQ3JBdmtENWJhMnlfdU8xRkNSeGo0QQ?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Malaysia",
+   "t": "ECRL promotions begin to affect express bus ticket sales, says operator",
+   "src": "NST Online",
+   "d": "2026-12-08T15:22:35Z",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSHhuM0REcjFWU0xQQmRTT0J1bjVVRDAxT0lkaU5UQlBaLVU1WTAzdUhjcXUwZkQtaHIxc2NmTmhGODNsLWs5UVBmRWRRYnQ2bW1IR1FROC02TG1pQjV2TUZUUTAwbVFQOTEtMjFKVWVrbHdQVmxfUEZlSUw1RFNRLUg3MWxXcmJvRExtUi1RMmJVMGJVV2VoSkxqSE5vcGtRdmVWNE1UczgzVlpVXzJxRWxBV1pBTllGNlHSAb8BQVVfeXFMUDREV3N1NmZvOHdhdFZBSmRfV0VVVjRpQkZ4SUZjYTB4V2ZaYlptSzNzX0Z5aThSYUNsb2U5elNkYmNmdWNUSXMzeXpFRW9CM2c3SmJLMTgwd0NsM0xBNzUxZF81Rm90dlNndlJWbGhFSW1DS3AtX0loWWZQcmp2eHBjSlN5VEwzVkhkWU1MR2VoYTEyZUdEQzh0ckI4NTVaWmJEV3dDLWg0QXN6NHZLX2V1QW9UMk9FVGhZN2lfanc?oc=5",
    "img": ""
   },
   {
@@ -115,9 +115,17 @@
   },
   {
    "cat": "Research",
+   "t": "NLR Explores Ethanol’s Potential in the Growing Marine Fuel Market",
+   "src": "nlr.gov",
+   "d": "2026-12-02T16:43:11Z",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOVBCaEV1UExhUzNOZ05CbF96b0s0c0cyaHBqakJrZlpFcXBQS3Y4UWFiQUFrQkl5RmhsQmEyMGRwclZoeGZDUmJDNlVqbVFZM3NzUUU5VmJ4U1l1bXJGQUNicUxjcV9RTEtZa1o2ZTdjRFZlY3NCSUMzbm4wTUVOaTNfQzNQVGcySHBJOHpMUHZPRlRqVnpoLTdLbjZUWVl6NTlXTklPdVRfWHN0WGQw?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Research",
    "t": "Carbon Pricing: A New Market Signal for Vessel Valuation | Newswise",
    "src": "Newswise",
-   "d": "2026-12-01T06:05:00Z",
+   "d": "2026-12-01T08:00:00Z",
    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdzk5TzNmV1RiUUtFamZtekpMOHphTHJ3RlhlSFhTY3lxUTdnT0JkdTFpaDZLZUJERVEyZUV0aWZ0cGZQSmVtazNQR1p4eURvZDg0dE9Qa1l4ZXBuU1NtdzdLQ3E3eng1cDg3TGh0SG4xenUwVmtBNUtxaEhkdG5xU1NKUWVNQkh4bjhmOW1xUmFkLTjSAZMBQVVfeXFMTnc5OU8zZldUYlFLRWpmbXpKTDh6YUxyd0ZYZUhYU2N5cVE3Z09CZHUxaWg2S2VCREVRMmVFdGlmdHBmUEplbWszUEdaeHlEb2Q4NHRPUGtZeGVwblNTbXc3S0NxN3p4NXA4N0xodEhuMXp1MFZrQTVLcWhIZHRucVNTSlFlTUJIeG44ZjltcVJhZC04?oc=5",
    "img": ""
   },
@@ -131,18 +139,10 @@
   },
   {
    "cat": "Research",
-   "t": "Study Finds Synchronized Check-In and Security Screening Raises Air Passengers' Propensity to Use UAM Airport Shuttles - Avi-Go",
-   "src": "Avi-Go",
-   "d": "2026-12-04T16:51:53Z",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOYm5tWVplemF6VHdmT2pscGlDWjNFcTJuc1AxTzhwNnp0bGFlQWhHcWNkM1pmdE9SM0VmMWVySFBtaTVyc1hyQk5FbjVlUlI5ZlZQVWVyT0JrSEFzTWE3OWdUMGxCekpsRTlJNmVVbi1VMXc?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Research",
-   "t": "Mass transit - Finance, Funding, Infrastructure",
-   "src": "Britannica",
-   "d": "2026-11-26T08:00:00Z",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vd3pPY0NFOG8zeUtTSHV0blZHenI1NTkwUlkyUmhReUxHdU5HWE1CYkM3WUxmSDRMWENza2NFRlZkR3NFQktxVll4ejQ4NjA3QXZUb2lwMVhQV2o1SFVwaXJ1WlF4cTNYRHVKTTE0SHcwMHNz?oc=5",
+   "t": "Driving a more equitable transition to EVs",
+   "src": "University of Michigan News",
+   "d": "2026-12-02T16:06:10Z",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50QUR4ZU9FeEltdVdmVlNITndicUNxcWxISlZZbjhEUkNKUHV2VHpXeWZiUnA5UnlZYndZWUU0NVJxNUtQVGctNURmWDJBNnowSlJMb0piOS04cDNIYXF5aEtzZWtrX2VkMTkzRC1iUDl3WDVz?oc=5",
    "img": ""
   }
  ]
