@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:56:21Z",
+ "updated": "2026-12-12T10:52:40Z",
  "items": [
   {
    "cat": "News",
@@ -7,6 +7,14 @@
    "src": "ESA",
    "d": "2026-12-07T12:51:31Z",
    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU1A5SXc3VWk1aThKXzM0ZTRkYTFCSk1zNl85bzh6ZkcyUXZhRXlfLXY3OUZBekdiSG9Bb2JITVRjbGpjRXRGbHZzb01UR1FrQjlFOUpCX0hOOEJwYkZ6dmkxX1pFV1ZzdXRtc2lNbGN6Umt0NEpIY2VobktSZERsTEQ1Y3NIdGV4Q2FYLVNMdmhyXzhmbjFjaWlnWGR2RHkwYVo5ZWJQdlB2WkkzVWNxbG9jNDBxb0wwNjBiVjhFTTE3UmljRDBfeG5XY1ljRDB2S2psT2pn?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "News",
+   "t": "Bike-sharing must be at heart of city mobility planning, say operators",
+   "src": "Cities Today",
+   "d": "2026-12-12T07:38:14Z",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTTN3c0F6UzB2OVlTcXBVSEVhS1RFbkxPbWp4WjNDbmp4Y3M4X0YtSkJPYlc5ajlfM3JpUFM3dDVMTUMwdWNreDA5eTJPeVZmYURrRXFiRWxBb1VkNldZZHhyTy0xWlFqVy02NjhOQWRRdGlLMkNnUFV1YVpzWmxEeVhlSko2SXozaHp2dEh2RW1maF83eVVKb05QZGNDbk91YTZOYk9R?oc=5",
    "img": ""
   },
   {
@@ -42,14 +50,6 @@
    "img": ""
   },
   {
-   "cat": "News",
-   "t": "ESA and Rome transport operator explore satellite data for sustainable urban mobility",
-   "src": "Tech Review Africa",
-   "d": "2026-12-10T01:09:06Z",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObHVRM0t6ZjhNS1ZkNmpxemMtdGc3bVhtamFGM1Jic2MwOGpEU3hQckxSdW80SWVGSlhhc2tMaHd3XzJ6UnZicV93M0tUbGgwOFI5a1p2a1ZLYUpyOENYMGNqTEh6bGNTZXJ2YnFUNVJadVpOcFJIVXp6ZTZPZHdmYTgtb0V3SzktWGpvRlJfd2pDZmY2QTFwd0d0eUdpbUcwTFBnbjJqdFROMkt4Ni1ZTVN0cExmbEsxX1d1ak9pR2FyUQ?oc=5",
-   "img": ""
-  },
-  {
    "cat": "Malaysia",
    "t": "Hannah calls for more public transport exposure for children",
    "src": "The Sun Malaysia",
@@ -75,18 +75,18 @@
   },
   {
    "cat": "Malaysia",
-   "t": "Teaching children to navigate public transport independently",
-   "src": "The Sun Malaysia",
-   "d": "2026-12-08T01:04:20Z",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeG1QU2ItYkY4UV9CdHdNeEVqazVHenJLTXNvRTJPMElLQmRuS1p2Z29wd1Vpc0c5b0tuYjFtcUNWZXM4T3RCeHhnNFhjOXRXd3Eyc3pBRHlwM1ZQV2dIeFdrUG45Tl9QeWt2cHhSVG9KTkVWSndQQVZfNmhQTzJYTHI4MFpSMVd0di0zcGk4SUE?oc=5",
+   "t": "Sarawak ART system to take off by April",
+   "src": "Free Malaysia Today",
+   "d": "2026-12-11T10:36:00Z",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQUgzU1dIU1g4QmxXdmhSekRzNFpfY2Q4MXVaSEI2UkF4dkhVSVdtRDJCV1VSZGRfdlE1Z0F0VUtiZDlyak1GTmxzd08taFBvV0RNdF9ZSWl4RncxVUFiREk3anNwNDdkN3FsYUlrVUlXdFBQRy1SaDJaMFpmNGdHZEg1VDBNUzgwcVkwNmhiQjlxRVZ2Y1JWdUktei1DcUxlV3c?oc=5",
    "img": ""
   },
   {
    "cat": "Malaysia",
-   "t": "ECRL promotions begin to affect express bus ticket sales, says operator",
+   "t": "First ECRL train arrives in Kota Baru",
    "src": "NST Online",
-   "d": "2026-12-08T15:22:35Z",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSHhuM0REcjFWU0xQQmRTT0J1bjVVRDAxT0lkaU5UQlBaLVU1WTAzdUhjcXUwZkQtaHIxc2NmTmhGODNsLWs5UVBmRWRRYnQ2bW1IR1FROC02TG1pQjV2TUZUUTAwbVFQOTEtMjFKVWVrbHdQVmxfUEZlSUw1RFNRLUg3MWxXcmJvRExtUi1RMmJVMGJVV2VoSkxqSE5vcGtRdmVWNE1UczgzVlpVXzJxRWxBV1pBTllGNlHSAb8BQVVfeXFMUDREV3N1NmZvOHdhdFZBSmRfV0VVVjRpQkZ4SUZjYTB4V2ZaYlptSzNzX0Z5aThSYUNsb2U5elNkYmNmdWNUSXMzeXpFRW9CM2c3SmJLMTgwd0NsM0xBNzUxZF81Rm90dlNndlJWbGhFSW1DS3AtX0loWWZQcmp2eHBjSlN5VEwzVkhkWU1MR2VoYTEyZUdEQzh0ckI4NTVaWmJEV3dDLWg0QXN6NHZLX2V1QW9UMk9FVGhZN2lfanc?oc=5",
+   "d": "2026-12-12T06:06:24Z",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU044b0txSDRKMktTMjZfY3N4VC1FT0dFVUw4aUJQMjFrTUdtMzNtcVM4ODI0b2g4V1lrWHVlN3ZtTUZSdDktM0dHNjJYRlh2RElNZFFuTDJja29tZWtCSmZUN2k3dFlQZmRZMzJXNWZMeUJ3SGp6Z0k0YnNzbnJEcHZaNEFnZFVHUmt1MG9jd2HSAZYBQVVfeXFMT2VIazF2V0h4UFR6LXBQV0ZxV29vWkpuVmZvN0RDRlFrN0gyMklwMDRsaTZIZkM3bGxHZEs0bC0wb0IwT1lNZVBrcEhTZW1FdUFPa3FfNWtPYXFyaFNua3VOcElsejJNLTBuLXZmM2MxNElJaFVoUUhPWTI3TFNvMnF1ZW96WGFLdll5ZE1rVGVYenRqTVB3?oc=5",
    "img": ""
   },
   {
@@ -103,14 +103,6 @@
    "src": "Cornell Chronicle",
    "d": "2026-12-07T18:39:06Z",
    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0xNT2IyYW5ua28tUWVUMWtNdW9WUGgzbjNRXy1XdlNlMkJzcE9Val9Dd0tURG8xVkprWE16TWpoZDUxemQ3REJ0aExVT1lodDFsci1sM3RiVU41ektZNndyUmc2aVZMYm9JVmtmS1ZuMjdTa3VTWkhkSDlieng2NlZrb0RYRzk2V2JqUk04Nm9VZXNKbjNhbnJNWmw5QkdhS3NPZA?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Research",
-   "t": "UC Davis and University of Nairobi Sign Agreement to Advance Transportation Research and Education",
-   "src": "UC Davis",
-   "d": "2026-12-04T18:46:37Z",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU0ZyWE1KVUNzOElyYkJTRTVKY01YNThVM3RtODM1YjFqejZpY1o0QW9JSlNROGZVOGNRSEhOUHdZWTUySFpiOVZLWlEtQXdHNUZQeFc4SzRtTGxxYnFXWGxiSlUwdEQ1MlRqQzk4RjZSSXhxTGpBRU53aV93UHZ4LTRLS2VDUmVuOGs4eDhwemFHWUR0TFdIT2xzTzVQOXVDWDJreHBQeVo2NkVXYndMTDcxMDJVUG9tWHR5dlJ3?oc=5",
    "img": ""
   },
   {
@@ -143,6 +135,14 @@
    "src": "Avi-Go",
    "d": "2026-12-04T16:51:53Z",
    "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOYm5tWVplemF6VHdmT2pscGlDWjNFcTJuc1AxTzhwNnp0bGFlQWhHcWNkM1pmdE9SM0VmMWVySFBtaTVyc1hyQk5FbjVlUlI5ZlZQVWVyT0JrSEFzTWE3OWdUMGxCekpsRTlJNmVVbi1VMXc?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Research",
+   "t": "Research shows how emissions data, politics and charging access shape EV demand",
+   "src": "Tech Xplore",
+   "d": "2026-12-03T08:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa3FrYTFjVE1uX1VPVFctR1NIa3pBUGdQM2IwT1NaSER1TTdzOWtxdTdSanhlNDJkMGpKLTdnMTIwSjdFeWtsc1c4cThJNEYtM1BLRExqdXFiTHVHQmhLMTh3cUxXdmVJZGJQTmRtTXg4SG1QLXp3YnNQejBNUGxZODl3?oc=5",
    "img": ""
   }
  ]
