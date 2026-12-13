@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T03:44:16Z",
+ "updated": "2026-12-13T20:45:48Z",
  "items": [
   {
    "cat": "News",
@@ -27,14 +27,6 @@
   },
   {
    "cat": "News",
-   "t": "Contractual Risks Shape Mexico's Urban Mobility Projects",
-   "src": "Mexico Business News",
-   "d": "2026-12-03T15:19:34Z",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNlllQXpHSjQtdDhkdUNLOGZ4T1M2UWZfMDRNS2xXVFRjMXNraEpxRHZ5ckltTlZiRlBZUUF0cjZ2aVFFaFJjU0U1cDdEOC1RTXd0Nl91Y1hEOElCalBGRlhaNWlSVGlmd2FTbUlGcGZ5SllMN3piaFgteVNRSEdMT0JCaFdBdWZIR0puRUlVM29wNEp6RFhEQmZfWVI0bDVSN1FhQWJn?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "News",
    "t": "Why we need to build heat resilience into urban transport networks",
    "src": "New Civil Engineer",
    "d": "2026-12-11T06:54:00Z",
@@ -43,18 +35,18 @@
   },
   {
    "cat": "News",
+   "t": "Philippine EV Bus Company Wants to Fix Local Public Transportation",
+   "src": "CleanTechnica",
+   "d": "2026-12-13T11:51:59Z",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPakpoRGFsdERxakF2R0tiQ01lYlJzZmtPSzdPRzkyMjFDbXdUcnhQNlBMODRuckpCV1FQOVBIYVpGSkx2cHNyNktjT2xxSUx5dkZld2NveGpxRWI3bnp6Zmh3aVRRRU5hRExxeTVqUERxMnl3bnotYWFTX3dPMmtIc05LTTh0NmdRRzhOUmNzMzRlclg2MmJTcUdEeVphTGZXRlMzS1dMNA?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "News",
    "t": "EIT Urban Mobility Market Dialogue explores how cities can make better use of mobility data and AI",
    "src": "eunewsletter.eu",
    "d": "2026-12-02T15:22:36Z",
    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUnJTZzNRUkFLR21hdkMzN1J6Zm5QNE53VnpDcjg4bDhhcklqMjdTRFhjLVNoblZ5VkdIeXhycm9vWkJaMmdmTUU4QV9DNU84QlZpV183Nm1QaWRRa1VuZF9FX0VQQWQxSElWSTdtei11MHI0c2RwWWpWelFKZ3pPT0Q5NGdiVlJxQkRxT0s0elhOQkloTDR4ZlNLZnVENFJkcmU1aFlocWxPNnUzUVdIUzYxMWlWTVVUX0ZXOWxRNkM?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Malaysia",
-   "t": "Hannah calls for more public transport exposure for children",
-   "src": "The Sun Malaysia",
-   "d": "2026-12-03T05:02:58Z",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2ODFqMVZVSnY3M2pSN0V4TmdIQjVkZDktX0g2MFcxM1FFeTI1WU9OaWE1MjFoUjdVdDQ4TjR1d2FkNG5iWDliUEJMRHRyOHEwTkY1U2V2WnBYMVd5UFFnenJmMXpFLVNxeTNYTS1FMk5XeC0xUTNWVU1yd21EUQ?oc=5",
    "img": ""
   },
   {
@@ -75,26 +67,34 @@
   },
   {
    "cat": "Malaysia",
-   "t": "Sarawak ART system to take off by April",
-   "src": "Free Malaysia Today",
-   "d": "2026-12-11T10:36:00Z",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQUgzU1dIU1g4QmxXdmhSekRzNFpfY2Q4MXVaSEI2UkF4dkhVSVdtRDJCV1VSZGRfdlE1Z0F0VUtiZDlyak1GTmxzd08taFBvV0RNdF9ZSWl4RncxVUFiREk3anNwNDdkN3FsYUlrVUlXdFBQRy1SaDJaMFpmNGdHZEg1VDBNUzgwcVkwNmhiQjlxRVZ2Y1JWdUktei1DcUxlV3c?oc=5",
+   "t": "Open payment system for Klang Valley public transport delayed after failed tender – Loke",
+   "src": "The Sun Malaysia",
+   "d": "2026-11-30T08:45:18Z",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMHh4QmVhRDhaSWFfdTlhdWo2dXVta2xCZjEwdVYxQS1odHNqblJTam14NzdYaUxEa1V5WVVwR3BlTndPVXBVUHhFaFJRT2ZwM1FXZ2RnY1hud2VLZElieDZZVzlVLWU4NVczMFI3NFJ2TG9FekxiQUQ3SENQNUJIVVkwcExOTXVnVThPLXJrQVNMNFhzc1pvTnYzdlMwcDNXcjNfTjlJV2ZCaHNkNERN?oc=5",
    "img": ""
   },
   {
    "cat": "Malaysia",
-   "t": "MOT open to one unlimited pass for LRT, MRT, KTM Komuter and Smart Selangor buses – needs study",
-   "src": "Paul Tan's Automotive News",
-   "d": "2026-12-11T06:38:32Z",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV0pEOXBoZDR3bWNIZVlxREFRNGhyV0dSNEdvMmhTejFadi1EMzZEMXZhRHF2M0JFVzd1dGVodlhTRy14anhFTHNDWHRTTzFscExKb2xxVlJ6MGRoMHhaU2daOXRYZG5yZDJ3NDZYSUxzRmsycDJTeDM0RHFOVElDWUpQZ0tuam0zVVlHdmljaE1neXlVa1Rj?oc=5",
+   "t": "Factsheet: RTS Link Woodlands North Station Media Preview",
+   "src": "Land Transport Authority (LTA)",
+   "d": "2026-12-02T08:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcExqVEJKbnlPQUVIUDY1cXlZRGZJZjNiVWZxU0QwVWdwSXFfd3psZ1NVMWpidXo4dGs5Z1dCX2J5YkpmMjRDeVU3V2Z0aGlIeVVuZndqS0luWldETXdiMmdoYkRiYmZhU0JPdGRDV3pldzR0cnNpdkJvdUs3ZGxyWkhzNGFJMmdCQ2RMQXVBV1dDd0lvZkJBZWZJYVpSdllVUHh2Q2gyX294dl9uZXJwNUFlRG9yZmRtRnpZQm5HcTQ2ZzEtYUxydUlBNjFXRzA?oc=5",
    "img": ""
   },
   {
    "cat": "Malaysia",
-   "t": "First ECRL train arrives in Kota Baru",
+   "t": "Malaysian scholar: China–Malaysia cooperation makes century-old rail dream come true",
+   "src": "Guangdong News",
+   "d": "2026-12-13T14:46:15Z",
+   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qdEdOZlNNT3RlV1FtUlB1bklrOElKWGRrREpIcElyOTVISUMzOXB5Y2M5a0ozN3doWjlPcVVmczRPd3ROaXFYSmZITGFSYkUwcU5DdzlweTdUVVBDMk9NT1JwalRoQQ?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Malaysia",
+   "t": "Terengganu plans feeder buses to link ECRL stations with towns",
    "src": "NST Online",
-   "d": "2026-12-12T06:06:24Z",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU044b0txSDRKMktTMjZfY3N4VC1FT0dFVUw4aUJQMjFrTUdtMzNtcVM4ODI0b2g4V1lrWHVlN3ZtTUZSdDktM0dHNjJYRlh2RElNZFFuTDJja29tZWtCSmZUN2k3dFlQZmRZMzJXNWZMeUJ3SGp6Z0k0YnNzbnJEcHZaNEFnZFVHUmt1MG9jd2HSAZYBQVVfeXFMT2VIazF2V0h4UFR6LXBQV0ZxV29vWkpuVmZvN0RDRlFrN0gyMklwMDRsaTZIZkM3bGxHZEs0bC0wb0IwT1lNZVBrcEhTZW1FdUFPa3FfNWtPYXFyaFNua3VOcElsejJNLTBuLXZmM2MxNElJaFVoUUhPWTI3TFNvMnF1ZW96WGFLdll5ZE1rVGVYenRqTVB3?oc=5",
+   "d": "2026-12-13T13:07:51Z",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUXA0TkxTamlmdW5YZllvNVl1SjM2Zno2TnV0V29mSEJkSzVCbk5sMlhCOWJhLW5VQVBoMXY4b3hXTFJZcXctQWd0TTZIZHdvS1hWUnY0eDVkNTkxRC04eE0zTEp4MjJPbzR2OXlxNDE4LUxhQUJKSWgtcGZOZkJpTlhuaGh6clNYUnRodUp4R0tYMFpHaFROV2NEY1NfSmxQSGk5bVZUSGU3aUnSAbABQVVfeXFMTmJlMmp2RDB1dmNlWkh6SEdpWTJaUndKaDNCdUVrUjBybDVJaEN6OEtlVWMwdkF5cnM2NkowbC16cnJDcm5rMFFjODBNeGxkMkd0bjRfTXh6VWdzNUludkRkOVB0dGZpRXJxTFpGbW5SZy1DYXNIQ1R1MERpZTN6bVZYSEt4STZMMk9mNjNJdmFwZG1KZHZ6QS1jcGdNSHNKRmYyUVBDZFFtRjNTMVhOdGg?oc=5",
    "img": ""
   },
   {
@@ -131,18 +131,18 @@
   },
   {
    "cat": "Research",
-   "t": "Driving a more equitable transition to EVs",
-   "src": "EurekAlert!",
-   "d": "2026-12-10T08:00:00Z",
-   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93aTlwVS1obEI1LTZnME5ISlZxMnZZM1d4Ukc4dzNhUFFYNUlqdVowSFJoVXdYS1g0NFNoN2ZkbFB6T1VqamtweHZ2VDkybWZtN3g0RjJ6TnFFeWh6?oc=5",
+   "t": "Study Finds Synchronized Check-In and Security Screening Raises Air Passengers' Propensity to Use UAM Airport Shuttles - Avi-Go",
+   "src": "Avi-Go",
+   "d": "2026-12-04T16:51:53Z",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOYm5tWVplemF6VHdmT2pscGlDWjNFcTJuc1AxTzhwNnp0bGFlQWhHcWNkM1pmdE9SM0VmMWVySFBtaTVyc1hyQk5FbjVlUlI5ZlZQVWVyT0JrSEFzTWE3OWdUMGxCekpsRTlJNmVVbi1VMXc?oc=5",
    "img": ""
   },
   {
    "cat": "Research",
-   "t": "Research shows how emissions data, politics and charging access shape EV demand",
-   "src": "Tech Xplore",
-   "d": "2026-12-03T08:00:00Z",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa3FrYTFjVE1uX1VPVFctR1NIa3pBUGdQM2IwT1NaSER1TTdzOWtxdTdSanhlNDJkMGpKLTdnMTIwSjdFeWtsc1c4cThJNEYtM1BLRExqdXFiTHVHQmhLMTh3cUxXdmVJZGJQTmRtTXg4SG1QLXp3YnNQejBNUGxZODl3?oc=5",
+   "t": "Driving a more equitable transition to EVs",
+   "src": "EurekAlert!",
+   "d": "2026-12-10T08:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93aTlwVS1obEI1LTZnME5ISlZxMnZZM1d4Ukc4dzNhUFFYNUlqdVowSFJoVXdYS1g0NFNoN2ZkbFB6T1VqamtweHZ2VDkybWZtN3g0RjJ6TnFFeWh6?oc=5",
    "img": ""
   }
  ]
