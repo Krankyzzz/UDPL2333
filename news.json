@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-15T09:20:03Z",
+ "updated": "2026-12-16T05:29:18Z",
  "items": [
-  {
-   "cat": "News",
-   "t": "Nga eyes cooperation with China in urban planning and TOD",
-   "src": "EdgeProp",
-   "d": "2026-12-14T08:33:04Z",
-   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU3A5WHFnM2hjNUdLellGeEtvTjNUbkV0NlhNcm5GUmF2V2pseFBBS0ItZm85QUdmUHFZV1dmbGVaMjRpZGk0bmxSdUs3VHVJVWhqVXduZkVScHZfLWtoSURXWlljNlZUaHhYRW82em9SNURCWjhLLXVZdUVlNGRVUEs0X1JsVXZDenhCQVZVaXdFZUE?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "News",
-   "t": "Govt plans to draw on China's experience in urban planning for TOD development, says Housing Minister",
-   "src": "The Star",
-   "d": "2026-12-14T08:41:00Z",
-   "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcWl0MUdBV2VPcmpBS0FaMTd6S0RONFNXa1hsbUVrbHJubWpna1ZqQl85Wnl2aU9xVDRSSmVGTzhtVjlrY2hlekFuQ3VpeklDY1g4ZWc2NmpqY3pVR1dXNGViQmczZFNvZ1FLeGhpQmxwUGtUcG9yVDVCWjlpZzNSTkdubzR4WUpDWWVQcjRfWndNNFlOUnJ0c3JEb3pCMlNHUU1aMGVkTXVia1Nua1pwMDNtbnFpQU5zWG4zN1I0MkZxQ1ZPQy11RkdWLUNERDY3bEdqbkMzbDVUcnE2WGpvU0o1TUZGdUU?oc=5",
-   "img": ""
-  },
   {
    "cat": "News",
    "t": "Nga eyes China’s urban planning model for Malaysia",
@@ -47,6 +31,22 @@
    "src": "Heriot-Watt University",
    "d": "2026-12-04T08:00:00Z",
    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVFJHQU9iNlA0SmNyTHRPVXp0RS04NzNUblRFQURZR1N6ZXl3dVB3YW1hcHljYUpFbGkxZWlQVXhlWXJ5eTlOVjNUNEJnRzZXcFNRZHdOZldMTllEblFPOXV2cjhQakhVRFh3WDRxelJ1RUlNR0Y5NnprenVPbEZUQ0F0bEdqN3VBRnBId0VBVkdYa1M1WWNFdDZwcml5cndlQkd1ZlpPRDhyT1VGcTZ6WmdIRm9pLXVRakNBQmxR?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "News",
+   "t": "Why we need to build heat resilience into urban transport networks",
+   "src": "New Civil Engineer",
+   "d": "2026-12-11T06:54:00Z",
+   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkYTBab0tsT1JVNnBGSG5sMy1wOWNaNUhVNzhERHRYZTFZUUZ6MzQ4UktaMGZVVmpBMFZRa1AzWFIxR0I1ZmZCRlVkMHBVNi1KUnJyTA?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "News",
+   "t": "Philippine EV Bus Company Wants to Fix Local Public Transportation",
+   "src": "CleanTechnica",
+   "d": "2026-12-13T11:51:59Z",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPakpoRGFsdERxakF2R0tiQ01lYlJzZmtPSzdPRzkyMjFDbXdUcnhQNlBMODRuckpCV1FQOVBIYVpGSkx2cHNyNktjT2xxSUx5dkZld2NveGpxRWI3bnp6Zmh3aVRRRU5hRExxeTVqUERxMnl3bnotYWFTX3dPMmtIc05LTTh0NmdRRzhOUmNzMzRlclg2MmJTcUdEeVphTGZXRlMzS1dMNA?oc=5",
    "img": ""
   },
   {
@@ -83,14 +83,6 @@
   },
   {
    "cat": "Malaysia",
-   "t": "ECRL promotions begin to affect express bus ticket sales, says operator",
-   "src": "NST Online",
-   "d": "2026-12-08T15:22:35Z",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSHhuM0REcjFWU0xQQmRTT0J1bjVVRDAxT0lkaU5UQlBaLVU1WTAzdUhjcXUwZkQtaHIxc2NmTmhGODNsLWs5UVBmRWRRYnQ2bW1IR1FROC02TG1pQjV2TUZUUTAwbVFQOTEtMjFKVWVrbHdQVmxfUEZlSUw1RFNRLUg3MWxXcmJvRExtUi1RMmJVMGJVV2VoSkxqSE5vcGtRdmVWNE1UczgzVlpVXzJxRWxBV1pBTllGNlHSAb8BQVVfeXFMUDREV3N1NmZvOHdhdFZBSmRfV0VVVjRpQkZ4SUZjYTB4V2ZaYlptSzNzX0Z5aThSYUNsb2U5elNkYmNmdWNUSXMzeXpFRW9CM2c3SmJLMTgwd0NsM0xBNzUxZF81Rm90dlNndlJWbGhFSW1DS3AtX0loWWZQcmp2eHBjSlN5VEwzVkhkWU1MR2VoYTEyZUdEQzh0ckI4NTVaWmJEV3dDLWg0QXN6NHZLX2V1QW9UMk9FVGhZN2lfanc?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Malaysia",
    "t": "Malaysia Book of Records recognises LRT3 Shah Alam Line as country's first smart, sustainable rail system",
    "src": "Paul Tan's Automotive News",
    "d": "2026-12-14T07:15:36Z",
@@ -98,11 +90,11 @@
    "img": ""
   },
   {
-   "cat": "Research",
-   "t": "Observational evidence of a limited driving reduction with no detectable public transport increase during a Sydney fuel price shock | npj Sustainable Mobility and Transport",
-   "src": "Nature",
-   "d": "2026-12-03T17:09:07Z",
-   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93YkZaNHY3WXVmT2JTYzUza0ZBTURnN1I3VG8xWWJFdjFBVWRIVkw1bHFSMGQ5SEI1THJ3R0liZ2JmdnFGbWxJOW1rV2dXWVdoeEJoQVJjbS1obnpxaDYw?oc=5",
+   "cat": "Malaysia",
+   "t": "ECRL promotions begin to affect express bus ticket sales, says operator",
+   "src": "NST Online",
+   "d": "2026-12-08T15:22:35Z",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSHhuM0REcjFWU0xQQmRTT0J1bjVVRDAxT0lkaU5UQlBaLVU1WTAzdUhjcXUwZkQtaHIxc2NmTmhGODNsLWs5UVBmRWRRYnQ2bW1IR1FROC02TG1pQjV2TUZUUTAwbVFQOTEtMjFKVWVrbHdQVmxfUEZlSUw1RFNRLUg3MWxXcmJvRExtUi1RMmJVMGJVV2VoSkxqSE5vcGtRdmVWNE1UczgzVlpVXzJxRWxBV1pBTllGNlHSAb8BQVVfeXFMUDREV3N1NmZvOHdhdFZBSmRfV0VVVjRpQkZ4SUZjYTB4V2ZaYlptSzNzX0Z5aThSYUNsb2U5elNkYmNmdWNUSXMzeXpFRW9CM2c3SmJLMTgwd0NsM0xBNzUxZF81Rm90dlNndlJWbGhFSW1DS3AtX0loWWZQcmp2eHBjSlN5VEwzVkhkWU1MR2VoYTEyZUdEQzh0ckI4NTVaWmJEV3dDLWg0QXN6NHZLX2V1QW9UMk9FVGhZN2lfanc?oc=5",
    "img": ""
   },
   {
@@ -115,18 +107,18 @@
   },
   {
    "cat": "Research",
-   "t": "NLR Explores Ethanol’s Potential in the Growing Marine Fuel Market",
-   "src": "nlr.gov",
-   "d": "2026-12-02T16:43:11Z",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOVBCaEV1UExhUzNOZ05CbF96b0s0c0cyaHBqakJrZlpFcXBQS3Y4UWFiQUFrQkl5RmhsQmEyMGRwclZoeGZDUmJDNlVqbVFZM3NzUUU5VmJ4U1l1bXJGQUNicUxjcV9RTEtZa1o2ZTdjRFZlY3NCSUMzbm4wTUVOaTNfQzNQVGcySHBJOHpMUHZPRlRqVnpoLTdLbjZUWVl6NTlXTklPdVRfWHN0WGQw?oc=5",
+   "t": "Observational evidence of a limited driving reduction with no detectable public transport increase during a Sydney fuel price shock | npj Sustainable Mobility and Transport",
+   "src": "Nature",
+   "d": "2026-12-03T17:09:07Z",
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93YkZaNHY3WXVmT2JTYzUza0ZBTURnN1I3VG8xWWJFdjFBVWRIVkw1bHFSMGQ5SEI1THJ3R0liZ2JmdnFGbWxJOW1rV2dXWVdoeEJoQVJjbS1obnpxaDYw?oc=5",
    "img": ""
   },
   {
    "cat": "Research",
-   "t": "Study Finds Synchronized Check-In and Security Screening Raises Air Passengers' Propensity to Use UAM Airport Shuttles - Avi-Go",
-   "src": "Avi-Go",
-   "d": "2026-12-04T16:51:53Z",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOYm5tWVplemF6VHdmT2pscGlDWjNFcTJuc1AxTzhwNnp0bGFlQWhHcWNkM1pmdE9SM0VmMWVySFBtaTVyc1hyQk5FbjVlUlI5ZlZQVWVyT0JrSEFzTWE3OWdUMGxCekpsRTlJNmVVbi1VMXc?oc=5",
+   "t": "Hasanuddin University Explores Research Collaboration with the University of Tokyo on Sustainable Urban Mobility",
+   "src": "Hasanuddin University",
+   "d": "2026-12-02T08:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5kWWFYSzJ4ZmlpSnZEbFVfYW1iYldOdjFkbVVlWmhMVDBFb2dTYjZMQ05ZMEJfV3h5Q1JOcG9CUWU3SGtLRHlqag?oc=5",
    "img": ""
   },
   {
@@ -143,6 +135,14 @@
    "src": "Tech Xplore",
    "d": "2026-12-03T08:00:00Z",
    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa3FrYTFjVE1uX1VPVFctR1NIa3pBUGdQM2IwT1NaSER1TTdzOWtxdTdSanhlNDJkMGpKLTdnMTIwSjdFeWtsc1c4cThJNEYtM1BLRExqdXFiTHVHQmhLMTh3cUxXdmVJZGJQTmRtTXg4SG1QLXp3YnNQejBNUGxZODl3?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Research",
+   "t": "Study Finds Synchronized Check-In and Security Screening Raises Air Passengers' Propensity to Use UAM Airport Shuttles - Avi-Go",
+   "src": "Avi-Go",
+   "d": "2026-12-04T16:51:53Z",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOYm5tWVplemF6VHdmT2pscGlDWjNFcTJuc1AxTzhwNnp0bGFlQWhHcWNkM1pmdE9SM0VmMWVySFBtaTVyc1hyQk5FbjVlUlI5ZlZQVWVyT0JrSEFzTWE3OWdUMGxCekpsRTlJNmVVbi1VMXc?oc=5",
    "img": ""
   }
  ]
