@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:29:18Z",
+ "updated": "2026-12-16T16:36:42Z",
  "items": [
   {
    "cat": "News",
@@ -11,18 +11,18 @@
   },
   {
    "cat": "News",
-   "t": "Fostering collaboration between ESA and Rome city transport",
-   "src": "ESA",
-   "d": "2026-12-07T12:51:31Z",
-   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU1A5SXc3VWk1aThKXzM0ZTRkYTFCSk1zNl85bzh6ZkcyUXZhRXlfLXY3OUZBekdiSG9Bb2JITVRjbGpjRXRGbHZzb01UR1FrQjlFOUpCX0hOOEJwYkZ6dmkxX1pFV1ZzdXRtc2lNbGN6Umt0NEpIY2VobktSZERsTEQ1Y3NIdGV4Q2FYLVNMdmhyXzhmbjFjaWlnWGR2RHkwYVo5ZWJQdlB2WkkzVWNxbG9jNDBxb0wwNjBiVjhFTTE3UmljRDBfeG5XY1ljRDB2S2psT2pn?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "News",
    "t": "Bike-sharing must be at heart of city mobility planning, say operators",
    "src": "Cities Today",
    "d": "2026-12-12T08:11:06Z",
    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTTN3c0F6UzB2OVlTcXBVSEVhS1RFbkxPbWp4WjNDbmp4Y3M4X0YtSkJPYlc5ajlfM3JpUFM3dDVMTUMwdWNreDA5eTJPeVZmYURrRXFiRWxBb1VkNldZZHhyTy0xWlFqVy02NjhOQWRRdGlLMkNnUFV1YVpzWmxEeVhlSko2SXozaHp2dEh2RW1maF83eVVKb05QZGNDbk91YTZOYk9R?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "News",
+   "t": "Fostering collaboration between ESA and Rome city transport",
+   "src": "ESA",
+   "d": "2026-12-07T12:51:31Z",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU1A5SXc3VWk1aThKXzM0ZTRkYTFCSk1zNl85bzh6ZkcyUXZhRXlfLXY3OUZBekdiSG9Bb2JITVRjbGpjRXRGbHZzb01UR1FrQjlFOUpCX0hOOEJwYkZ6dmkxX1pFV1ZzdXRtc2lNbGN6Umt0NEpIY2VobktSZERsTEQ1Y3NIdGV4Q2FYLVNMdmhyXzhmbjFjaWlnWGR2RHkwYVo5ZWJQdlB2WkkzVWNxbG9jNDBxb0wwNjBiVjhFTTE3UmljRDBfeG5XY1ljRDB2S2psT2pn?oc=5",
    "img": ""
   },
   {
@@ -43,18 +43,10 @@
   },
   {
    "cat": "News",
-   "t": "Philippine EV Bus Company Wants to Fix Local Public Transportation",
-   "src": "CleanTechnica",
-   "d": "2026-12-13T11:51:59Z",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPakpoRGFsdERxakF2R0tiQ01lYlJzZmtPSzdPRzkyMjFDbXdUcnhQNlBMODRuckpCV1FQOVBIYVpGSkx2cHNyNktjT2xxSUx5dkZld2NveGpxRWI3bnp6Zmh3aVRRRU5hRExxeTVqUERxMnl3bnotYWFTX3dPMmtIc05LTTh0NmdRRzhOUmNzMzRlclg2MmJTcUdEeVphTGZXRlMzS1dMNA?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Malaysia",
-   "t": "Traffic dispersal, public transport systems in JB to be rolled out before RTS Link starts, says Transport Ministry",
-   "src": "The Star",
-   "d": "2026-12-08T08:50:00Z",
-   "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQ0ZtMk9yTjBNVFhSRGE4elpfem1GZnhUY29jdk5KZ1F6eUJ2Wm9ONGR0Z1F1dEZqRUZDaFNqMjJDenNiYWp4U0N6Tmk0Vl9FT2c0N2RTOFVhd1NyT1Z4R09hRkk4UC1DQ0kzWVlfaERNM1VLVkFkVDI1X2NJUjBTUGhreEZLMWdlOUNmSDRfbEVEeDhpQmp1TlVmcVJSYld3NWh3cElsSkdpWkdnNFFZMmxDcnFCZmdlRlRuVkJsNTU1UGpORzQxRmJqZWtlbkJfR2JNNWZrT0hDX1pFR29HLVhxb0M2dFVXT1pkNTZ2LWRoNFFT?oc=5",
+   "t": "ESA and Rome transport operator explore satellite data for sustainable urban mobility",
+   "src": "Tech Review Africa",
+   "d": "2026-12-10T01:09:06Z",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObHVRM0t6ZjhNS1ZkNmpxemMtdGc3bVhtamFGM1Jic2MwOGpEU3hQckxSdW80SWVGSlhhc2tMaHd3XzJ6UnZicV93M0tUbGgwOFI5a1p2a1ZLYUpyOENYMGNqTEh6bGNTZXJ2YnFUNVJadVpOcFJIVXp6ZTZPZHdmYTgtb0V3SzktWGpvRlJfd2pDZmY2QTFwd0d0eUdpbUcwTFBnbjJqdFROMkt4Ni1ZTVN0cExmbEsxX1d1ak9pR2FyUQ?oc=5",
    "img": ""
   },
   {
@@ -83,10 +75,18 @@
   },
   {
    "cat": "Malaysia",
-   "t": "Malaysia Book of Records recognises LRT3 Shah Alam Line as country's first smart, sustainable rail system",
-   "src": "Paul Tan's Automotive News",
-   "d": "2026-12-14T07:15:36Z",
-   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd2dIYmRIcG5pam9lNUtqelAyNklMSHVVR2poM0Uxd2ZlQzJxU2tGSk1HekptUmxIbzdfcVRyQ05NWDJQTTBET2xEMUtlWkxtbktFd1pzbzJBUXZqSW14STJTYTVYaDhzUWNFWXdySFdNM2ZDOUlyRkRFZXNSclJTeXFBcFI1MUxubXhadG55emt5c21mRmhpNWduSzZFc2YtMTl4bmswUjVLVUJROU9JYTRpQktvbHRPY19JRUdkVlVoTEVZWDRwVDQzR3BpS2k0?oc=5",
+   "t": "States Told To Improve Public Transport Links To ECRL Stations",
+   "src": "BusinessToday Malaysia",
+   "d": "2026-12-16T07:24:55Z",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbVVMZGhBeDFYc3FPUWVaaXU5OG1MeGY0aXRuVlFqRXJCNUUyX0tzQmFfM1VfLURkY3l5VHQzWXM0emwtWWJPZG1LanQ2R0VVZUV2TTRRUFNBUGhBTF9ORmxpU3JsemdLMU9oSHIzOGRuZ25fYnhaUElzRnNFZVFBbnk5RFZiQmlSVU5ZTkotM0s1YnF3NlpGR0NscWNRQkZiaTRibmZxcXdVYk0?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Malaysia",
+   "t": "YOURSAY | Transport woes show T'ganu govt's failure to plan",
+   "src": "Malaysiakini",
+   "d": "2026-12-16T01:18:00Z",
+   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeTBkM1A4dFBXRXRpWFU1dklIVFV6U0xQb0NYdHJROHk5N2N6NXZoelBaR3l4eUl6T21RQlE4TmlrZXUwcXdKRzJ3RFlfWk1hZnhVMkxNclJic3FTMG1SRWlpd0xxOUF5TUhiTGtIX0Vnb1ZTdzZoYkpVV2ZOVGdJZzJOU0h0RXVseHFlRkFRN1lYV0ZuRGh1X25aZFQ?oc=5",
    "img": ""
   },
   {
@@ -109,16 +109,16 @@
    "cat": "Research",
    "t": "Observational evidence of a limited driving reduction with no detectable public transport increase during a Sydney fuel price shock | npj Sustainable Mobility and Transport",
    "src": "Nature",
-   "d": "2026-12-03T17:09:07Z",
+   "d": "2026-12-03T08:00:00Z",
    "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93YkZaNHY3WXVmT2JTYzUza0ZBTURnN1I3VG8xWWJFdjFBVWRIVkw1bHFSMGQ5SEI1THJ3R0liZ2JmdnFGbWxJOW1rV2dXWVdoeEJoQVJjbS1obnpxaDYw?oc=5",
    "img": ""
   },
   {
    "cat": "Research",
-   "t": "Hasanuddin University Explores Research Collaboration with the University of Tokyo on Sustainable Urban Mobility",
-   "src": "Hasanuddin University",
-   "d": "2026-12-02T08:00:00Z",
-   "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5kWWFYSzJ4ZmlpSnZEbFVfYW1iYldOdjFkbVVlWmhMVDBFb2dTYjZMQ05ZMEJfV3h5Q1JOcG9CUWU3SGtLRHlqag?oc=5",
+   "t": "NLR Explores Ethanol’s Potential in the Growing Marine Fuel Market",
+   "src": "nlr.gov",
+   "d": "2026-12-02T16:43:11Z",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOVBCaEV1UExhUzNOZ05CbF96b0s0c0cyaHBqakJrZlpFcXBQS3Y4UWFiQUFrQkl5RmhsQmEyMGRwclZoeGZDUmJDNlVqbVFZM3NzUUU5VmJ4U1l1bXJGQUNicUxjcV9RTEtZa1o2ZTdjRFZlY3NCSUMzbm4wTUVOaTNfQzNQVGcySHBJOHpMUHZPRlRqVnpoLTdLbjZUWVl6NTlXTklPdVRfWHN0WGQw?oc=5",
    "img": ""
   },
   {
