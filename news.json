@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:14:34Z",
+ "updated": "2026-12-17T19:29:33Z",
  "items": [
   {
    "cat": "News",
@@ -7,6 +7,14 @@
    "src": "The Sun Malaysia",
    "d": "2026-12-14T09:00:07Z",
    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQUZhT3ZOMmU4QzFTSkVKNUZOUVk1WHM5YTJhN21mMW1PRzI4ZTFad3VWM1hsWFRySVAzaTdPY3pQaG0xV1JqVGJQbGh5d2d5Q1VaZUtxM0lHeWFlZjhhOUNzdHNXLTA1UGRtTVdMOHd3M3RHMU9pUHhKSnhRbzJKZ3BGNTFKV2ppY01JeV9MdkJrSGhEWWdHZEdYN0UwaFA1WGdV?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "News",
+   "t": "Fostering collaboration between ESA and Rome city transport",
+   "src": "ESA",
+   "d": "2026-12-07T12:51:31Z",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU1A5SXc3VWk1aThKXzM0ZTRkYTFCSk1zNl85bzh6ZkcyUXZhRXlfLXY3OUZBekdiSG9Bb2JITVRjbGpjRXRGbHZzb01UR1FrQjlFOUpCX0hOOEJwYkZ6dmkxX1pFV1ZzdXRtc2lNbGN6Umt0NEpIY2VobktSZERsTEQ1Y3NIdGV4Q2FYLVNMdmhyXzhmbjFjaWlnWGR2RHkwYVo5ZWJQdlB2WkkzVWNxbG9jNDBxb0wwNjBiVjhFTTE3UmljRDBfeG5XY1ljRDB2S2psT2pn?oc=5",
    "img": ""
   },
   {
@@ -19,14 +27,6 @@
   },
   {
    "cat": "News",
-   "t": "The ECRL is running, but the last mile remains unfinished",
-   "src": "MySinchew",
-   "d": "2026-12-17T11:48:53Z",
-   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VSW5xNE9uajZXNUo1MDA0RkpVa0dDVjAwRU85NUxscDZnNFE2UkdGUFVuMEotdEFhU3cwcXE1U0o2Y1dDd1FiMUJ0d2p5WG5NQng3VmowS3J0cFVuYzFUR19TVWV5VVBMaWVTRVh2cHFjZw?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "News",
    "t": "Passenger transport scientists use AI to accelerate West Midlands decarbonisation research - Heriot-Watt University",
    "src": "Heriot-Watt University",
    "d": "2026-12-04T08:00:00Z",
@@ -35,10 +35,10 @@
   },
   {
    "cat": "News",
-   "t": "Why we need to build heat resilience into urban transport networks",
-   "src": "New Civil Engineer",
-   "d": "2026-12-11T06:54:00Z",
-   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkYTBab0tsT1JVNnBGSG5sMy1wOWNaNUhVNzhERHRYZTFZUUZ6MzQ4UktaMGZVVmpBMFZRa1AzWFIxR0I1ZmZCRlVkMHBVNi1KUnJyTA?oc=5",
+   "t": "The ECRL is running, but the last mile remains unfinished",
+   "src": "星洲人",
+   "d": "2026-12-17T14:52:08Z",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05QnJIbzJrWXZsTEM3bzYtN214V1h5SXlGQzV4QnZKMnZjQll3ck1wTmRJWE5hWE9TajVMNFhSdG40Nmp3VGkwMWdnaEc0UzJqemlOcmlPUE5sZ2oyVkJaMm9HVUZ2dy05bEtTMUlEWjVaSmRJTlE?oc=5",
    "img": ""
   },
   {
@@ -59,10 +59,10 @@
   },
   {
    "cat": "Malaysia",
-   "t": "Traffic dispersal, public transport systems in JB to be rolled out before RTS Link starts, says Transport Ministry",
-   "src": "The Star",
-   "d": "2026-12-08T08:50:00Z",
-   "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQ0ZtMk9yTjBNVFhSRGE4elpfem1GZnhUY29jdk5KZ1F6eUJ2Wm9ONGR0Z1F1dEZqRUZDaFNqMjJDenNiYWp4U0N6Tmk0Vl9FT2c0N2RTOFVhd1NyT1Z4R09hRkk4UC1DQ0kzWVlfaERNM1VLVkFkVDI1X2NJUjBTUGhreEZLMWdlOUNmSDRfbEVEeDhpQmp1TlVmcVJSYld3NWh3cElsSkdpWkdnNFFZMmxDcnFCZmdlRlRuVkJsNTU1UGpORzQxRmJqZWtlbkJfR2JNNWZrT0hDX1pFR29HLVhxb0M2dFVXT1pkNTZ2LWRoNFFT?oc=5",
+   "t": "Terengganu looks to improve ECRL feeder transport",
+   "src": "Free Malaysia Today",
+   "d": "2026-12-15T01:13:56Z",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZEJnbWpPeGdlLXdfZ1lNVTU5VEg5RnExQlBSa0xXMDJpOU12NVVZSlF1eWM5Rk01T3B3R2Y2WnVTTUJOTE1XeWN0U0dFa3dqYW9CdUV3NnVpSUxRN204bG5YQ1NaOEoyR19aeXFJYThGS2p0WElSa0RXXzl2aU5BQURMMWM3a2F3TlVNcjhWQkg3SDhTaTNrbFVldlA2bEVMd3M5TUxQS0FJVkFNMDNZ?oc=5",
    "img": ""
   },
   {
@@ -71,14 +71,6 @@
    "src": "Malay Mail",
    "d": "2026-12-17T01:26:29Z",
    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeVJFalRVNGdKY0NNMUZJSHlBOHdabm5lOENhMXBGWjV1SzdhQ3pYN1p1dVk0TXd3VWZxcGVXcnhmRjV6cFQzV3JSa2dDTWR6SVZWbzhRd0JGVDFjdUg1TkZUYjNPVkcwdUtqZDdlVnpOSmlKRE9VMHNBcUV4RU5HYjJvbTBRTG5ERFdVUzZLVHVmTGVydFHSAZsBQVVfeXFMTXpqajRMbTZ1X2ZLWEthN0EzMUNhNGJQbl9xa0dXcjc2U3A1X1VISXJ3dEYtX2xPQ2ZUZ2lVZTZxV2htNGpCdEdQTEF1S0Y5QUxiUmVkNEs0NFdpZTBOQzdPdzg3WU05ODlJbVVoSDBvVDcyVW5DdjhoUU1xUjJjZG9CSUl1SERjQ2hxT0s0YkRjV25yS01QRUU2TWM?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Malaysia",
-   "t": "Terengganu looks to improve ECRL feeder transport",
-   "src": "Free Malaysia Today",
-   "d": "2026-12-15T01:13:56Z",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZEJnbWpPeGdlLXdfZ1lNVTU5VEg5RnExQlBSa0xXMDJpOU12NVVZSlF1eWM5Rk01T3B3R2Y2WnVTTUJOTE1XeWN0U0dFa3dqYW9CdUV3NnVpSUxRN204bG5YQ1NaOEoyR19aeXFJYThGS2p0WElSa0RXXzl2aU5BQURMMWM3a2F3TlVNcjhWQkg3SDhTaTNrbFVldlA2bEVMd3M5TUxQS0FJVkFNMDNZ?oc=5",
    "img": ""
   },
   {
@@ -95,6 +87,14 @@
    "src": "NST Online",
    "d": "2026-12-13T13:07:51Z",
    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUXA0TkxTamlmdW5YZllvNVl1SjM2Zno2TnV0V29mSEJkSzVCbk5sMlhCOWJhLW5VQVBoMXY4b3hXTFJZcXctQWd0TTZIZHdvS1hWUnY0eDVkNTkxRC04eE0zTEp4MjJPbzR2OXlxNDE4LUxhQUJKSWgtcGZOZkJpTlhuaGh6clNYUnRodUp4R0tYMFpHaFROV2NEY1NfSmxQSGk5bVZUSGU3aUnSAbABQVVfeXFMTmJlMmp2RDB1dmNlWkh6SEdpWTJaUndKaDNCdUVrUjBybDVJaEN6OEtlVWMwdkF5cnM2NkowbC16cnJDcm5rMFFjODBNeGxkMkd0bjRfTXh6VWdzNUludkRkOVB0dGZpRXJxTFpGbW5SZy1DYXNIQ1R1MERpZTN6bVZYSEt4STZMMk9mNjNJdmFwZG1KZHZ6QS1jcGdNSHNKRmYyUVBDZFFtRjNTMVhOdGg?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Malaysia",
+   "t": "States Told To Improve Public Transport Links To ECRL Stations",
+   "src": "BusinessToday Malaysia",
+   "d": "2026-12-16T07:24:55Z",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbVVMZGhBeDFYc3FPUWVaaXU5OG1MeGY0aXRuVlFqRXJCNUUyX0tzQmFfM1VfLURkY3l5VHQzWXM0emwtWWJPZG1LanQ2R0VVZUV2TTRRUFNBUGhBTF9ORmxpU3JsemdLMU9oSHIzOGRuZ25fYnhaUElzRnNFZVFBbnk5RFZiQmlSVU5ZTkotM0s1YnF3NlpGR0NscWNRQkZiaTRibmZxcXdVYk0?oc=5",
    "img": ""
   },
   {
@@ -123,6 +123,14 @@
   },
   {
    "cat": "Research",
+   "t": "New UK freight simulation framework reveals hidden risks in fleet electrification",
+   "src": "Tech Xplore",
+   "d": "2026-12-07T08:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQzFJUDVKV01fVXNNVG54VXdIM0Q1NEU3cTI1Q01vVFMzeXhqaEpDR1BfSnUxVGVKRW81bFNKdDA0THRIem5UTG5CaVFENklEbm9YSVlRbmZiaTFNaTRQeHAtYU5uSjRsZVUzM2sySmpUaFZpYXVKQWZyVTVhZmhJWE5sSk9oRnc?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Research",
    "t": "Driving a more equitable transition to EVs",
    "src": "EurekAlert!",
    "d": "2026-12-10T08:00:00Z",
@@ -135,14 +143,6 @@
    "src": "Avi-Go",
    "d": "2026-12-04T16:51:53Z",
    "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOYm5tWVplemF6VHdmT2pscGlDWjNFcTJuc1AxTzhwNnp0bGFlQWhHcWNkM1pmdE9SM0VmMWVySFBtaTVyc1hyQk5FbjVlUlI5ZlZQVWVyT0JrSEFzTWE3OWdUMGxCekpsRTlJNmVVbi1VMXc?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Research",
-   "t": "Penn IUR’s Elizabeth Delmelle on neighborhood change, urban inequality, and urban transportation",
-   "src": "Penn Today",
-   "d": "2026-12-16T12:00:00Z",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQazlrMDdHbF9XT2lFNnlBRGRlRzhXWGtrWjdhelhsOTBpRng3cm9oWE9KdHF1aEp3RmtIWEdJM2NnQV9JcHZCRUxJSlR5RGhOUzlfV25NM1VJWWpYd2g3OWZnVnRkZmJ2VGlleU9yVkUzZEpNUHpYY0R5bXdJd3Q5VjExQl81VG5vWW1MVTBIVThxZzRXb2ZtTkN0Y0YyX3JYRUM1aWIxRnFkbmJ6UTRtbVlkUWZQb0FULVRJR0ZSV0U?oc=5",
    "img": ""
   }
  ]
