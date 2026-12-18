@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:29:33Z",
+ "updated": "2026-12-18T09:03:26Z",
  "items": [
   {
    "cat": "News",
@@ -27,14 +27,6 @@
   },
   {
    "cat": "News",
-   "t": "Passenger transport scientists use AI to accelerate West Midlands decarbonisation research - Heriot-Watt University",
-   "src": "Heriot-Watt University",
-   "d": "2026-12-04T08:00:00Z",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVFJHQU9iNlA0SmNyTHRPVXp0RS04NzNUblRFQURZR1N6ZXl3dVB3YW1hcHljYUpFbGkxZWlQVXhlWXJ5eTlOVjNUNEJnRzZXcFNRZHdOZldMTllEblFPOXV2cjhQakhVRFh3WDRxelJ1RUlNR0Y5NnprenVPbEZUQ0F0bEdqN3VBRnBId0VBVkdYa1M1WWNFdDZwcml5cndlQkd1ZlpPRDhyT1VGcTZ6WmdIRm9pLXVRakNBQmxR?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "News",
    "t": "The ECRL is running, but the last mile remains unfinished",
    "src": "星洲人",
    "d": "2026-12-17T14:52:08Z",
@@ -50,19 +42,19 @@
    "img": ""
   },
   {
+   "cat": "News",
+   "t": "Connecting Perth: A new vision for how we move around our city",
+   "src": "City of Perth",
+   "d": "2026-12-10T05:04:01Z",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTWducG5EQS1acU1hcFJNcEt6aFNtb2UtTWhlSXFWaWdWRXZwbjExQlBkNUZxMlBxaGJoazUtXzlHWFBKOFhRbHNoZFpRemYxUmdMMExkVHBPY1dMV3dwbHZXQ1RDT2N4dklkOGR1Vm5DQVUtOEUybUxHcExibkhwM0E0QkFMV1FxeUcxYjE3dTBWSkpmUUJ3QkxJT0xVRjBiM3VLV0dDbUVNQTcxNTVtYw?oc=5",
+   "img": ""
+  },
+  {
    "cat": "Malaysia",
    "t": "ART public transport system set to start ops by April 2027 — Sarawak premier",
    "src": "The Edge Malaysia",
    "d": "2026-12-11T10:18:37Z",
    "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaRWEtYUY2Y2NoUDR5UmdVR3ludkJmQmN3Ymk0QUJabGlma19oR2VFNkFEel9rUnVvTkZ4RVBFS21lNmQ1RF9nQVZjQlJiSlls?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Malaysia",
-   "t": "Terengganu looks to improve ECRL feeder transport",
-   "src": "Free Malaysia Today",
-   "d": "2026-12-15T01:13:56Z",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZEJnbWpPeGdlLXdfZ1lNVTU5VEg5RnExQlBSa0xXMDJpOU12NVVZSlF1eWM5Rk01T3B3R2Y2WnVTTUJOTE1XeWN0U0dFa3dqYW9CdUV3NnVpSUxRN204bG5YQ1NaOEoyR19aeXFJYThGS2p0WElSa0RXXzl2aU5BQURMMWM3a2F3TlVNcjhWQkg3SDhTaTNrbFVldlA2bEVMd3M5TUxQS0FJVkFNMDNZ?oc=5",
    "img": ""
   },
   {
@@ -75,6 +67,14 @@
   },
   {
    "cat": "Malaysia",
+   "t": "Terengganu looks to improve ECRL feeder transport",
+   "src": "Free Malaysia Today",
+   "d": "2026-12-15T01:13:56Z",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZEJnbWpPeGdlLXdfZ1lNVTU5VEg5RnExQlBSa0xXMDJpOU12NVVZSlF1eWM5Rk01T3B3R2Y2WnVTTUJOTE1XeWN0U0dFa3dqYW9CdUV3NnVpSUxRN204bG5YQ1NaOEoyR19aeXFJYThGS2p0WElSa0RXXzl2aU5BQURMMWM3a2F3TlVNcjhWQkg3SDhTaTNrbFVldlA2bEVMd3M5TUxQS0FJVkFNMDNZ?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Malaysia",
    "t": "Terengganu provides buses to address public transport shortage at ECRL station",
    "src": "The Sun Malaysia",
    "d": "2026-12-14T10:28:10Z",
@@ -83,18 +83,18 @@
   },
   {
    "cat": "Malaysia",
-   "t": "Terengganu plans feeder buses to link ECRL stations with towns",
-   "src": "NST Online",
-   "d": "2026-12-13T13:07:51Z",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUXA0TkxTamlmdW5YZllvNVl1SjM2Zno2TnV0V29mSEJkSzVCbk5sMlhCOWJhLW5VQVBoMXY4b3hXTFJZcXctQWd0TTZIZHdvS1hWUnY0eDVkNTkxRC04eE0zTEp4MjJPbzR2OXlxNDE4LUxhQUJKSWgtcGZOZkJpTlhuaGh6clNYUnRodUp4R0tYMFpHaFROV2NEY1NfSmxQSGk5bVZUSGU3aUnSAbABQVVfeXFMTmJlMmp2RDB1dmNlWkh6SEdpWTJaUndKaDNCdUVrUjBybDVJaEN6OEtlVWMwdkF5cnM2NkowbC16cnJDcm5rMFFjODBNeGxkMkd0bjRfTXh6VWdzNUludkRkOVB0dGZpRXJxTFpGbW5SZy1DYXNIQ1R1MERpZTN6bVZYSEt4STZMMk9mNjNJdmFwZG1KZHZ6QS1jcGdNSHNKRmYyUVBDZFFtRjNTMVhOdGg?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Malaysia",
    "t": "States Told To Improve Public Transport Links To ECRL Stations",
    "src": "BusinessToday Malaysia",
    "d": "2026-12-16T07:24:55Z",
    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbVVMZGhBeDFYc3FPUWVaaXU5OG1MeGY0aXRuVlFqRXJCNUUyX0tzQmFfM1VfLURkY3l5VHQzWXM0emwtWWJPZG1LanQ2R0VVZUV2TTRRUFNBUGhBTF9ORmxpU3JsemdLMU9oSHIzOGRuZ25fYnhaUElzRnNFZVFBbnk5RFZiQmlSVU5ZTkotM0s1YnF3NlpGR0NscWNRQkZiaTRibmZxcXdVYk0?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Malaysia",
+   "t": "ECRL promotions begin to affect express bus ticket sales, says operator",
+   "src": "NST Online",
+   "d": "2026-12-08T08:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSHhuM0REcjFWU0xQQmRTT0J1bjVVRDAxT0lkaU5UQlBaLVU1WTAzdUhjcXUwZkQtaHIxc2NmTmhGODNsLWs5UVBmRWRRYnQ2bW1IR1FROC02TG1pQjV2TUZUUTAwbVFQOTEtMjFKVWVrbHdQVmxfUEZlSUw1RFNRLUg3MWxXcmJvRExtUi1RMmJVMGJVV2VoSkxqSE5vcGtRdmVWNE1UczgzVlpVXzJxRWxBV1pBTllGNlHSAb8BQVVfeXFMUDREV3N1NmZvOHdhdFZBSmRfV0VVVjRpQkZ4SUZjYTB4V2ZaYlptSzNzX0Z5aThSYUNsb2U5elNkYmNmdWNUSXMzeXpFRW9CM2c3SmJLMTgwd0NsM0xBNzUxZF81Rm90dlNndlJWbGhFSW1DS3AtX0loWWZQcmp2eHBjSlN5VEwzVkhkWU1MR2VoYTEyZUdEQzh0ckI4NTVaWmJEV3dDLWg0QXN6NHZLX2V1QW9UMk9FVGhZN2lfanc?oc=5",
    "img": ""
   },
   {
@@ -111,14 +111,6 @@
    "src": "UC Davis",
    "d": "2026-12-04T18:46:37Z",
    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU0ZyWE1KVUNzOElyYkJTRTVKY01YNThVM3RtODM1YjFqejZpY1o0QW9JSlNROGZVOGNRSEhOUHdZWTUySFpiOVZLWlEtQXdHNUZQeFc4SzRtTGxxYnFXWGxiSlUwdEQ1MlRqQzk4RjZSSXhxTGpBRU53aV93UHZ4LTRLS2VDUmVuOGs4eDhwemFHWUR0TFdIT2xzTzVQOXVDWDJreHBQeVo2NkVXYndMTDcxMDJVUG9tWHR5dlJ3?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Research",
-   "t": "Ever-bigger? Car size at a crossroads",
-   "src": "Transport & Environment",
-   "d": "2026-12-04T08:00:00Z",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWGxyWDhzcDA2U0RrNnBVZjEzcFY1MWEwUUVpa2lFQkFGYS1lRFRmVm9nNGlIZy1mZU5Jd3VveDFsRWdqQWdBWUtXSWZ1TFRyMzA1bnNxeUhmSEw4emprV0o0WXJBYUdRUlI5UE1TNDh6TDE3eDdxWG80ZEhwNUNkYTlqN3ozX29kaHc?oc=5",
    "img": ""
   },
   {
@@ -143,6 +135,14 @@
    "src": "Avi-Go",
    "d": "2026-12-04T16:51:53Z",
    "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOYm5tWVplemF6VHdmT2pscGlDWjNFcTJuc1AxTzhwNnp0bGFlQWhHcWNkM1pmdE9SM0VmMWVySFBtaTVyc1hyQk5FbjVlUlI5ZlZQVWVyT0JrSEFzTWE3OWdUMGxCekpsRTlJNmVVbi1VMXc?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Research",
+   "t": "Penn IUR’s Elizabeth Delmelle on neighborhood change, urban inequality, and urban transportation",
+   "src": "Penn Today",
+   "d": "2026-12-16T12:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQazlrMDdHbF9XT2lFNnlBRGRlRzhXWGtrWjdhelhsOTBpRng3cm9oWE9KdHF1aEp3RmtIWEdJM2NnQV9JcHZCRUxJSlR5RGhOUzlfV25NM1VJWWpYd2g3OWZnVnRkZmJ2VGlleU9yVkUzZEpNUHpYY0R5bXdJd3Q5VjExQl81VG5vWW1MVTBIVThxZzRXb2ZtTkN0Y0YyX3JYRUM1aWIxRnFkbmJ6UTRtbVlkUWZQb0FULVRJR0ZSV0U?oc=5",
    "img": ""
   }
  ]
