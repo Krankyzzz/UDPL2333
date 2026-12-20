@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-20T03:14:18Z",
+ "updated": "2026-12-20T11:29:03Z",
  "items": [
-  {
-   "cat": "News",
-   "t": "Traffic dispersal, public transport systems in JB to be rolled out before RTS Link starts, says Transport Ministry",
-   "src": "The Star",
-   "d": "2026-12-08T08:00:00Z",
-   "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQ0ZtMk9yTjBNVFhSRGE4elpfem1GZnhUY29jdk5KZ1F6eUJ2Wm9ONGR0Z1F1dEZqRUZDaFNqMjJDenNiYWp4U0N6Tmk0Vl9FT2c0N2RTOFVhd1NyT1Z4R09hRkk4UC1DQ0kzWVlfaERNM1VLVkFkVDI1X2NJUjBTUGhreEZLMWdlOUNmSDRfbEVEeDhpQmp1TlVmcVJSYld3NWh3cElsSkdpWkdnNFFZMmxDcnFCZmdlRlRuVkJsNTU1UGpORzQxRmJqZWtlbkJfR2JNNWZrT0hDX1pFR29HLVhxb0M2dFVXT1pkNTZ2LWRoNFFT?oc=5",
-   "img": ""
-  },
   {
    "cat": "News",
    "t": "Nga eyes China’s urban planning model for Malaysia",
@@ -20,7 +12,7 @@
   {
    "cat": "News",
    "t": "The ECRL is running, but the last mile remains unfinished",
-   "src": "MySinchew",
+   "src": "Sin Chew",
    "d": "2026-12-17T11:48:53Z",
    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VSW5xNE9uajZXNUo1MDA0RkpVa0dDVjAwRU85NUxscDZnNFE2UkdGUFVuMEotdEFhU3cwcXE1U0o2Y1dDd1FiMUJ0d2p5WG5NQng3VmowS3J0cFVuYzFUR19TVWV5VVBMaWVTRVh2cHFjZw?oc=5",
    "img": ""
@@ -43,6 +35,14 @@
   },
   {
    "cat": "News",
+   "t": "WFEO International Conference on Sustainable Transport Engineering",
+   "src": "Welcome to the United Nations",
+   "d": "2026-12-20T06:58:43Z",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS1IyNUMzOW9WTFExMlBpQXpWbV9hQjlwQlV3UTh0T3ZuLU8wbW9sUEZEalUyMDlreGM2aEdkbExUNFZpUThVSV9wZFctMmlxb0VQYXREWXQyZmt6ZzJoaWVmTnhzS0RCS0Z3OXV1QVVRTzNaZHR4aDY5QkRZeFFESVpOb2MzV1lRelZiRHVTRURMOE0zQ0VGQw?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "News",
    "t": "Philippine EV Bus Company Wants to Fix Local Public Transportation",
    "src": "CleanTechnica",
    "d": "2026-12-13T11:51:59Z",
@@ -53,7 +53,7 @@
    "cat": "Malaysia",
    "t": "ART public transport system set to start ops by April 2027 — Sarawak premier",
    "src": "The Edge Malaysia",
-   "d": "2026-12-11T10:18:37Z",
+   "d": "2026-12-11T08:00:00Z",
    "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaRWEtYUY2Y2NoUDR5UmdVR3ludkJmQmN3Ymk0QUJabGlma19oR2VFNkFEel9rUnVvTkZ4RVBFS21lNmQ1RF9nQVZjQlJiSlls?oc=5",
    "img": ""
   },
