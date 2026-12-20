@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:40:59Z",
+ "updated": "2026-12-20T03:14:18Z",
  "items": [
   {
    "cat": "News",
@@ -20,7 +20,7 @@
   {
    "cat": "News",
    "t": "The ECRL is running, but the last mile remains unfinished",
-   "src": "Sin Chew",
+   "src": "MySinchew",
    "d": "2026-12-17T11:48:53Z",
    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VSW5xNE9uajZXNUo1MDA0RkpVa0dDVjAwRU85NUxscDZnNFE2UkdGUFVuMEotdEFhU3cwcXE1U0o2Y1dDd1FiMUJ0d2p5WG5NQng3VmowS3J0cFVuYzFUR19TVWV5VVBMaWVTRVh2cHFjZw?oc=5",
    "img": ""
@@ -43,10 +43,10 @@
   },
   {
    "cat": "News",
-   "t": "Why we need to build heat resilience into urban transport networks",
-   "src": "New Civil Engineer",
-   "d": "2026-12-11T06:54:00Z",
-   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkYTBab0tsT1JVNnBGSG5sMy1wOWNaNUhVNzhERHRYZTFZUUZ6MzQ4UktaMGZVVmpBMFZRa1AzWFIxR0I1ZmZCRlVkMHBVNi1KUnJyTA?oc=5",
+   "t": "Philippine EV Bus Company Wants to Fix Local Public Transportation",
+   "src": "CleanTechnica",
+   "d": "2026-12-13T11:51:59Z",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPakpoRGFsdERxakF2R0tiQ01lYlJzZmtPSzdPRzkyMjFDbXdUcnhQNlBMODRuckpCV1FQOVBIYVpGSkx2cHNyNktjT2xxSUx5dkZld2NveGpxRWI3bnp6Zmh3aVRRRU5hRExxeTVqUERxMnl3bnotYWFTX3dPMmtIc05LTTh0NmdRRzhOUmNzMzRlclg2MmJTcUdEeVphTGZXRlMzS1dMNA?oc=5",
    "img": ""
   },
   {
@@ -115,14 +115,6 @@
   },
   {
    "cat": "Research",
-   "t": "Penn IUR’s Elizabeth Delmelle on neighborhood change, urban inequality, and urban transportation",
-   "src": "Penn Today",
-   "d": "2026-12-16T12:00:00Z",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQazlrMDdHbF9XT2lFNnlBRGRlRzhXWGtrWjdhelhsOTBpRng3cm9oWE9KdHF1aEp3RmtIWEdJM2NnQV9JcHZCRUxJSlR5RGhOUzlfV25NM1VJWWpYd2g3OWZnVnRkZmJ2VGlleU9yVkUzZEpNUHpYY0R5bXdJd3Q5VjExQl81VG5vWW1MVTBIVThxZzRXb2ZtTkN0Y0YyX3JYRUM1aWIxRnFkbmJ6UTRtbVlkUWZQb0FULVRJR0ZSV0U?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Research",
    "t": "Rocketroll: nuclear-electric spacecraft study",
    "src": "ESA",
    "d": "2026-12-18T04:48:11Z",
@@ -143,6 +135,14 @@
    "src": "조선일보",
    "d": "2026-12-11T10:50:08Z",
    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc0VmblJQZk1oNnUtSWh2V3hiY1ZCdXZselRTRWdjSm91NTctZ3hFWHAyWGJIZk80OF9oTlBCM3BFczFfYXdPWjRQM01DMlI2bFRHRWJxdWwwVGlQcG5fd0szYzNZTGI0ZUhWZzN5UWVHZTN2b25fVmh5UjlxRHFPcElWMGVqVjht?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Research",
+   "t": "Infrastructure needed for e-scooter safety",
+   "src": "The University of North Carolina at Chapel Hill",
+   "d": "2026-12-15T08:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aLWlXMF9zdFhJWnhSUEZzLWZWSWpLVHRuS21oclhiM3dGSnZoYTliSUUwbDEwNnZlZW1hdmJ3ZDVQRnJueWY1OXZNLWRHOWdicXBqMENTVkM2U0VEWjJ3VWtvc3N5LVFSSTF1Zi1VZnlmT05yQWRKNUJ2YUg?oc=5",
    "img": ""
   }
  ]
