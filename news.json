@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:17:27Z",
+ "updated": "2026-12-21T09:58:54Z",
  "items": [
   {
    "cat": "News",
@@ -7,14 +7,6 @@
    "src": "The Sun Malaysia",
    "d": "2026-12-14T09:00:07Z",
    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQUZhT3ZOMmU4QzFTSkVKNUZOUVk1WHM5YTJhN21mMW1PRzI4ZTFad3VWM1hsWFRySVAzaTdPY3pQaG0xV1JqVGJQbGh5d2d5Q1VaZUtxM0lHeWFlZjhhOUNzdHNXLTA1UGRtTVdMOHd3M3RHMU9pUHhKSnhRbzJKZ3BGNTFKV2ppY01JeV9MdkJrSGhEWWdHZEdYN0UwaFA1WGdV?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "News",
-   "t": "The ECRL is running, but the last mile remains unfinished",
-   "src": "Sin Chew",
-   "d": "2026-12-17T11:48:53Z",
-   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VSW5xNE9uajZXNUo1MDA0RkpVa0dDVjAwRU85NUxscDZnNFE2UkdGUFVuMEotdEFhU3cwcXE1U0o2Y1dDd1FiMUJ0d2p5WG5NQng3VmowS3J0cFVuYzFUR19TVWV5VVBMaWVTRVh2cHFjZw?oc=5",
    "img": ""
   },
   {
@@ -50,6 +42,14 @@
    "img": ""
   },
   {
+   "cat": "News",
+   "t": "Rapid transit | Public Transportation, Urban Planning & Commuter Rail",
+   "src": "Britannica",
+   "d": "2026-12-18T08:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qdjh5Mk1ud19jLW9HaFc5Nk9KNmJaTFNlN29zOHR4cW5QTlVTSHhmRVk3ZHZ5eFJMdUltTVFqUjBzOURMVlZtaktpUm5BZEtLbDcydk5QOUhGQkhDeEZ5ZQ?oc=5",
+   "img": ""
+  },
+  {
    "cat": "Malaysia",
    "t": "ART public transport system set to start ops by April 2027 — Sarawak premier",
    "src": "The Edge Malaysia",
@@ -77,7 +77,7 @@
    "cat": "Malaysia",
    "t": "ECRL begins operations, bringing new travel experience to East Coast residents",
    "src": "The Malaysian Reserve",
-   "d": "2026-12-12T07:30:28Z",
+   "d": "2026-12-12T08:00:00Z",
    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNjdZS1hhVmU2VXlwWWRFeGJfRGlnUE5icFQ0VTk3eVRGTFVuekJodVc2bjhtcTN1aF9RdGNRRWZ0UzhoS1pWV3k0bU96NGxJYzdWNmQ2aGE2d3h5NXVPeVNCREFYazF3UmdhUXo5NnRBZ0VqVnQtVXU5RUd5ck92RFNNTjNuZE1SamNqRWdTUWdUWmpRRlRzTWxMNVRWcTJWWUZDODJQN1QyOEtjRHNlR2NUV3J3Y0NJTjY5M3dR?oc=5",
    "img": ""
   },
@@ -107,10 +107,18 @@
   },
   {
    "cat": "Research",
-   "t": "New UK freight simulation framework reveals hidden risks in fleet electrification",
+   "t": "A machine learning and explainable AI framework for long distance travel mode choice: evidence from Bangladesh",
+   "src": "Nature",
+   "d": "2026-12-12T08:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtcHowX0Y1MHREMV9kX3NhRU1hdV83eU9MU1lPOWlmWVN2Yjl5TXpkb3h6R05oVG1ycUtTQ3RSdHgyQnBMaGRINVNaYzFEaWNXRGswY3ExUXpkbmRlT3E0?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Research",
+   "t": "Typeface choice affects how quickly, accurately drivers read in-car screens",
    "src": "Tech Xplore",
-   "d": "2026-12-07T08:00:00Z",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQzFJUDVKV01fVXNNVG54VXdIM0Q1NEU3cTI1Q01vVFMzeXhqaEpDR1BfSnUxVGVKRW81bFNKdDA0THRIem5UTG5CaVFENklEbm9YSVlRbmZiaTFNaTRQeHAtYU5uSjRsZVUzM2sySmpUaFZpYXVKQWZyVTVhZmhJWE5sSk9oRnc?oc=5",
+   "d": "2026-12-18T12:50:01Z",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWXIzcUF5bmtZNHB3MFVfNXFlU2J0d3psYTVYSDFJbGRRVnlyRmpMdnRicFIweGpPSUlBRlNfVlVrZ0tBcGpzRmhpdG9NR0l1emJTaktvNGtTeU12Vy1Qb0lWWTZOV0cyX0xZMEhpMzNsY2I4blQwSVRtYmRfYWFmY0ltcFhvdTNORzFR?oc=5",
    "img": ""
   },
   {
@@ -135,14 +143,6 @@
    "src": "조선일보",
    "d": "2026-12-11T10:50:08Z",
    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc0VmblJQZk1oNnUtSWh2V3hiY1ZCdXZselRTRWdjSm91NTctZ3hFWHAyWGJIZk80OF9oTlBCM3BFczFfYXdPWjRQM01DMlI2bFRHRWJxdWwwVGlQcG5fd0szYzNZTGI0ZUhWZzN5UWVHZTN2b25fVmh5UjlxRHFPcElWMGVqVjht?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Research",
-   "t": "Civil engineers can boost safety, protect infrastructure by improving truck parking",
-   "src": "American Society of Civil Engineers (ASCE)",
-   "d": "2026-12-19T05:29:44Z",
-   "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPeHoxckxwR0xDdDVkSHVLNDVuT25aV0NOZUFZeDc0ZTdqZkc3eGl0eFpHVHc2SVFTVVFKRHpUcmV4dW1qUWZJX2huOVpIZGtxNzZYTWJWbFJrMlJxYjAtSDhLSVFYa2NhbnFOZDd3MDhRV3NjOFFwajlvZURKZXpseVZVMHhMb1lSSjNSM1BQeUIwZlhoZUYtQXlFTFZYUklHYzdmY2pVSlVjMmtHNU5FdnFxUlNDR0VNWGZyMUpHNUFVNl8zcjZVQVJZM3hsWGZERGdmRjlkTnBqWEc1YUR2ZkkyVGZIMnA2Zng2blM5MnJEdEhScUd2eTlsay1sdw?oc=5",
    "img": ""
   }
  ]
