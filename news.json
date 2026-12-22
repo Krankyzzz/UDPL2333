@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-21T20:41:39Z",
+ "updated": "2026-12-22T02:31:26Z",
  "items": [
-  {
-   "cat": "News",
-   "t": "Nga eyes China’s urban planning model for Malaysia",
-   "src": "The Sun Malaysia",
-   "d": "2026-12-14T09:00:07Z",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQUZhT3ZOMmU4QzFTSkVKNUZOUVk1WHM5YTJhN21mMW1PRzI4ZTFad3VWM1hsWFRySVAzaTdPY3pQaG0xV1JqVGJQbGh5d2d5Q1VaZUtxM0lHeWFlZjhhOUNzdHNXLTA1UGRtTVdMOHd3M3RHMU9pUHhKSnhRbzJKZ3BGNTFKV2ppY01JeV9MdkJrSGhEWWdHZEdYN0UwaFA1WGdV?oc=5",
-   "img": ""
-  },
   {
    "cat": "News",
    "t": "WFEO International Conference on Sustainable Transport Engineering",
@@ -21,8 +13,16 @@
    "cat": "News",
    "t": "Bike-sharing must be at heart of city mobility planning, say operators",
    "src": "Cities Today Institute",
-   "d": "2026-12-12T08:11:06Z",
+   "d": "2026-12-11T08:00:00Z",
    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTTN3c0F6UzB2OVlTcXBVSEVhS1RFbkxPbWp4WjNDbmp4Y3M4X0YtSkJPYlc5ajlfM3JpUFM3dDVMTUMwdWNreDA5eTJPeVZmYURrRXFiRWxBb1VkNldZZHhyTy0xWlFqVy02NjhOQWRRdGlLMkNnUFV1YVpzWmxEeVhlSko2SXozaHp2dEh2RW1maF83eVVKb05QZGNDbk91YTZOYk9R?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "News",
+   "t": "Nga eyes China’s urban planning model for Malaysia",
+   "src": "Newswav",
+   "d": "2026-12-14T09:00:07Z",
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcWNWU3RyRm84dTlqTEVENnRoU01zYmppT3ZQb25NYktXNFUxeERQck9aQWlmelVsTXl5MTNRQi1FM0RWN1hORjZEMi14UkVpTjBOZEt3Y3dkUDJZZ3habDVNQzJDRTN5ZVVHblJadFF6VTNDbHViYnQwYmptUFJrV2FYMlQxY3ZNRDlNY0VRQU5UWk5paUE?oc=5",
    "img": ""
   },
   {
@@ -51,6 +51,14 @@
   },
   {
    "cat": "Malaysia",
+   "t": "Terengganu looks to improve ECRL feeder transport",
+   "src": "Free Malaysia Today",
+   "d": "2026-12-15T01:13:56Z",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZEJnbWpPeGdlLXdfZ1lNVTU5VEg5RnExQlBSa0xXMDJpOU12NVVZSlF1eWM5Rk01T3B3R2Y2WnVTTUJOTE1XeWN0U0dFa3dqYW9CdUV3NnVpSUxRN204bG5YQ1NaOEoyR19aeXFJYThGS2p0WElSa0RXXzl2aU5BQURMMWM3a2F3TlVNcjhWQkg3SDhTaTNrbFVldlA2bEVMd3M5TUxQS0FJVkFNMDNZ?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Malaysia",
    "t": "ART public transport system set to start ops by April 2027 — Sarawak premier",
    "src": "The Edge Malaysia",
    "d": "2026-12-11T08:00:00Z",
@@ -67,10 +75,10 @@
   },
   {
    "cat": "Malaysia",
-   "t": "Terengganu looks to improve ECRL feeder transport",
-   "src": "Free Malaysia Today",
-   "d": "2026-12-15T01:13:56Z",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZEJnbWpPeGdlLXdfZ1lNVTU5VEg5RnExQlBSa0xXMDJpOU12NVVZSlF1eWM5Rk01T3B3R2Y2WnVTTUJOTE1XeWN0U0dFa3dqYW9CdUV3NnVpSUxRN204bG5YQ1NaOEoyR19aeXFJYThGS2p0WElSa0RXXzl2aU5BQURMMWM3a2F3TlVNcjhWQkg3SDhTaTNrbFVldlA2bEVMd3M5TUxQS0FJVkFNMDNZ?oc=5",
+   "t": "Open payment system for Klang Valley public transport delayed after failed tender – Loke",
+   "src": "The Sun Malaysia",
+   "d": "2026-12-14T12:23:28Z",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMHh4QmVhRDhaSWFfdTlhdWo2dXVta2xCZjEwdVYxQS1odHNqblJTam14NzdYaUxEa1V5WVVwR3BlTndPVXBVUHhFaFJRT2ZwM1FXZ2RnY1hud2VLZElieDZZVzlVLWU4NVczMFI3NFJ2TG9FekxiQUQ3SENQNUJIVVkwcExOTXVnVThPLXJrQVNMNFhzc1pvTnYzdlMwcDNXcjNfTjlJV2ZCaHNkNERN?oc=5",
    "img": ""
   },
   {
@@ -87,14 +95,6 @@
    "src": "BusinessToday Malaysia",
    "d": "2026-12-16T07:24:55Z",
    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbVVMZGhBeDFYc3FPUWVaaXU5OG1MeGY0aXRuVlFqRXJCNUUyX0tzQmFfM1VfLURkY3l5VHQzWXM0emwtWWJPZG1LanQ2R0VVZUV2TTRRUFNBUGhBTF9ORmxpU3JsemdLMU9oSHIzOGRuZ25fYnhaUElzRnNFZVFBbnk5RFZiQmlSVU5ZTkotM0s1YnF3NlpGR0NscWNRQkZiaTRibmZxcXdVYk0?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Malaysia",
-   "t": "Terengganu provides buses to address public transport shortage at ECRL station",
-   "src": "The Sun Malaysia",
-   "d": "2026-12-14T10:28:10Z",
-   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaVh4QzFTYUI1Y1FkT09aTHp0RU9lXzZCR0VIdHRTZFMzYkx4VEdYTVdjbjNlQ0VJZWY3RlVEZDJGZ0J4TkFqbnBlNmt3QzVTdG16QVdBOHJFajBLc0g2OTRtV0EydEt5aXJFNEt6U3hPemRXRERFZHVRZTR6d3BtbW1LY2ozRng5V1B2SXQxMXFOUkYxSTBsR00waUtRd3ZQeFJ5N3dGMkpIWlRmcVhTckJ3bUtZS29CVzl2ZEo1TUdveEpQOG5fcFhR?oc=5",
    "img": ""
   },
   {
@@ -115,14 +115,6 @@
   },
   {
    "cat": "Research",
-   "t": "Why self-driving cars aren’t everywhere yet",
-   "src": "University of Michigan News",
-   "d": "2026-12-09T08:00:00Z",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XTUxRRWVnVjhBblh4NTBheFJYR1RHQlBJTVI5LTlSQXUxeTk3alozemwwaDlTQkZHVmFsN3BRZG1GbWtIQVRuU0tLMlRnek1acl9iaklPNy1mMGo3T3Y2QXlaS3lHRlJ6T2xaeTdILXFTaFYz?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Research",
    "t": "93% of Gyeonggi Third-Phase New Town Transport Projects Not Started",
    "src": "조선일보",
    "d": "2026-12-11T10:50:08Z",
@@ -131,10 +123,10 @@
   },
   {
    "cat": "Research",
-   "t": "Civil engineers can boost safety, protect infrastructure by improving truck parking",
-   "src": "American Society of Civil Engineers (ASCE)",
-   "d": "2026-12-19T05:29:44Z",
-   "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPeHoxckxwR0xDdDVkSHVLNDVuT25aV0NOZUFZeDc0ZTdqZkc3eGl0eFpHVHc2SVFTVVFKRHpUcmV4dW1qUWZJX2huOVpIZGtxNzZYTWJWbFJrMlJxYjAtSDhLSVFYa2NhbnFOZDd3MDhRV3NjOFFwajlvZURKZXpseVZVMHhMb1lSSjNSM1BQeUIwZlhoZUYtQXlFTFZYUklHYzdmY2pVSlVjMmtHNU5FdnFxUlNDR0VNWGZyMUpHNUFVNl8zcjZVQVJZM3hsWGZERGdmRjlkTnBqWEc1YUR2ZkkyVGZIMnA2Zng2blM5MnJEdEhScUd2eTlsay1sdw?oc=5",
+   "t": "Why self-driving cars aren’t everywhere yet",
+   "src": "University of Michigan News",
+   "d": "2026-12-09T08:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XTUxRRWVnVjhBblh4NTBheFJYR1RHQlBJTVI5LTlSQXUxeTk3alozemwwaDlTQkZHVmFsN3BRZG1GbWtIQVRuU0tLMlRnek1acl9iaklPNy1mMGo3T3Y2QXlaS3lHRlJ6T2xaeTdILXFTaFYz?oc=5",
    "img": ""
   },
   {
@@ -143,6 +135,14 @@
    "src": "The University of North Carolina at Chapel Hill",
    "d": "2026-12-15T08:00:00Z",
    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aLWlXMF9zdFhJWnhSUEZzLWZWSWpLVHRuS21oclhiM3dGSnZoYTliSUUwbDEwNnZlZW1hdmJ3ZDVQRnJueWY1OXZNLWRHOWdicXBqMENTVkM2U0VEWjJ3VWtvc3N5LVFSSTF1Zi1VZnlmT05yQWRKNUJ2YUg?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Research",
+   "t": "Closing an airport could boost nearby house prices by billions of euros, study finds",
+   "src": "The University of Manchester",
+   "d": "2026-12-09T08:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObFpacmlIc1prRFdnVDhqYWxrWXN3VC1UMng3T3N3dWxFUGk1dkthRXI3WGFwZzlDUFFKNzc0WEJISDBwRzZBckRpRTJHc2RWQzBtRE5tOFJfblQxTUQ3LUlMTjBmSXdPeGh6dHBQT3pENVIzTkhnRDhGQmROOGdTRW9PUV9Cc2VRUHVnbXFySWRFTXcxeWc?oc=5",
    "img": ""
   }
  ]
