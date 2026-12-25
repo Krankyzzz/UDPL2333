@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:46:59Z",
+ "updated": "2026-12-25T18:12:48Z",
  "items": [
   {
    "cat": "News",
@@ -59,6 +59,14 @@
   },
   {
    "cat": "Malaysia",
+   "t": "Public transport, affordable holidays put Kuala Lumpur on Christmas travel map",
+   "src": "The Vibes",
+   "d": "2026-12-25T09:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWUZ1bFVKbElJTUxhYUhLbHY5bFZQS0tyd2ZyWGVVT01tOVE4RmxidDVfNGJGeUMxNm04bkhuNnFGX2ZuX0VBUlNZT3hQM2xqLUZjR1I4Y0ZZLTJmaDhKcE1jZU1NbG5NQ0F1X0VWYTNKLURPaUQtX1gyS2Zibzk2TGh1QWlhRlBZdnU1UHB4V0kxTUNfN1B4VE9NSnRVU3N0eW5RbmQwMkh5cFdqRmNFdkVobTdMTEYyeGRjTEJVTHc?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Malaysia",
    "t": "Open payment system for Klang Valley public transport delayed after failed tender – Loke",
    "src": "The Sun Malaysia",
    "d": "2026-12-14T12:23:28Z",
@@ -90,19 +98,11 @@
    "img": ""
   },
   {
-   "cat": "Malaysia",
-   "t": "10 Southeast Asian Cities With the Best Public Transportation",
-   "src": "Tempo.co English",
-   "d": "2026-12-18T14:14:34Z",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVUUzTnFOR1duQ19jSEFzTjNLUTZwMkM3VHBQZUE1cnB0NmRSUUt4eFFNSm9rTDIxZFhKRkVzM2dQV3A2eVdCUXNUdVRBSzVmZVRNaVNIVXI0NVN6Vm1DRVg3aG9oN0ZjdTdoYktDdi14MjNTallHazB3WDdzTjZwUVYwSEdXMmRxUkxxd01nb0hBRHY4U296bmx3?oc=5",
-   "img": ""
-  },
-  {
    "cat": "Research",
-   "t": "A machine learning and explainable AI framework for long distance travel mode choice: evidence from Bangladesh",
-   "src": "Nature",
-   "d": "2026-12-12T08:00:00Z",
-   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtcHowX0Y1MHREMV9kX3NhRU1hdV83eU9MU1lPOWlmWVN2Yjl5TXpkb3h6R05oVG1ycUtTQ3RSdHgyQnBMaGRINVNaYzFEaWNXRGswY3ExUXpkbmRlT3E0?oc=5",
+   "t": "New Project: Exploring Completeness and Accuracy of Driver Crash Reporting of Property Damage Only Crashes - Crossroads",
+   "src": "Crossroads - A Minnesota Transportation Research Blog",
+   "d": "2026-12-22T15:30:00Z",
+   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNTR6Q3dQOTdVTUZPM2h2NGdWNDl4VlVaMjlJX0hRc1dNTXBYb0NWeWVpdkxpNm1lcnJNOEswM1U4b2JEc1p4eHI2aDQ0QWxhNFkxZlZ2Z25VYV9aMlR1MkdJek1aWXFLTTIyMjU2WmNpVGNiYk5GVWVUSm9pQTJxVVhKQl9jYWRkN1ZRVmh4Q3NqamxxTHVSdlZ5ZENhWlczOGtudXB3RFM1RmlPdTcyZTBOUFpsSmN4ejFuSGdzb285UHJSeXF3YkNqLWxwQTk5TC1EMkJiWHgyVFY1anRRTmtTWkYwVTJyRFE?oc=5",
    "img": ""
   },
   {
@@ -111,14 +111,6 @@
    "src": "Tech Xplore",
    "d": "2026-12-18T12:50:01Z",
    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWXIzcUF5bmtZNHB3MFVfNXFlU2J0d3psYTVYSDFJbGRRVnlyRmpMdnRicFIweGpPSUlBRlNfVlVrZ0tBcGpzRmhpdG9NR0l1emJTaktvNGtTeU12Vy1Qb0lWWTZOV0cyX0xZMEhpMzNsY2I4blQwSVRtYmRfYWFmY0ltcFhvdTNORzFR?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Research",
-   "t": "citizen report",
-   "src": "mntransportationresearch.org",
-   "d": "2026-12-22T15:30:00Z",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wMUJ2TGo0dkZiamtCQk90SE1LeEJyczJWVjRuZ2NNYUQ2VlpEaU1zZE1jTENKczRoSlBzeUQ4aklUVUExdHVSME8xMWpVV0VuSUtQT2o2TklwRy11NmlnTC1qQlJXcnM?oc=5",
    "img": ""
   },
   {
@@ -143,6 +135,14 @@
    "src": "AZoM",
    "d": "2026-12-23T07:11:00Z",
    "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VM1FOT2piNDlhTUFYZDRCZmN3NWNVZjJZWHlrTzJ0U2NXWHVfUWxTYzktbktfSDM5bWx3TE9uMm5EMXpzT1lQbGV6R1h6RFJxMGY4SDJn?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Research",
+   "t": "Study Explores Barriers to Colorectal Cancer Screening Among Black Immigrants",
+   "src": "Johns Hopkins Medicine",
+   "d": "2026-12-16T17:42:57Z",
+   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUEhXc0xGTW1mX1JNOGthZF85T1NIM0l1VGs4MUxNbHRiVjZ2RC0zb0kzVWtjNEp0dzcxS0oyTVIzOTlpdUoyVTlZb3NXQ2NqVUFSSlFDVXJYVXp2VUpiVDNkNXF0VkhZdUVpMWpVWlUzajE5Yng1NllQTDVXR09ZQkJPTi1ab3N3WTBrQzlfWUItMVVmWlotZWhqeWNMQV9UNHpya2Joc0VSbVRYYlM0N0RVbjlpSVJfeHJlTG4yNTMtb1dxYktDeGJ3bVJuRk1teWV1amNSdDJZOTFMRkE?oc=5",
    "img": ""
   }
  ]
