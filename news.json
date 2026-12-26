@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:13:51Z",
+ "updated": "2026-12-26T21:17:08Z",
  "items": [
   {
    "cat": "News",
@@ -115,6 +115,14 @@
   },
   {
    "cat": "Research",
+   "t": "Modeling pedestrian crash severity with spatial heterogeneity using a hybrid XGBoost-SHAP and random parameters logit approach",
+   "src": "Nature",
+   "d": "2026-12-21T14:11:03Z",
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oeXVUQTMzS1VrZHpSdXhLM0NNbDQ0dTN1d25VYUViUnlyT2JncVNPTVczZDJXYlllc1NHYjBNaDVTa2FLMmNuQTUxRV81aUlQdGZJS2NESzJ0RzduNlNR?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Research",
    "t": "Civil engineers can boost safety, protect infrastructure by improving truck parking",
    "src": "American Society of Civil Engineers (ASCE)",
    "d": "2026-12-19T05:29:44Z",
@@ -135,14 +143,6 @@
    "src": "ESA",
    "d": "2026-12-18T04:48:11Z",
    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1A5RE9mcXZya1ZjQmF0Y3ozd2t0ODdDSi1KRVpBUF84WHF2d0U0bEpab3gwaDY1Q3pPRjEwVHdXbGhZSjJMUUlwSUVTNmEwdks0UDRkb2hXVllPdXB5RmI3d1JUMzBTVlRCT044S1lnZ1FBZDg2NlQ3SE9ac3JRSUNqQzhYcnNrY0d6M3QwelFqdTNVbkRYU0EwZ2tKVXFEM21PVzJWc3hUVURHdldZOHNxZkRPeEYxaEVOSGp1T1Z6ajNjQUxpdzZ5MDdLb0o4UWdkbURTZjVsczFLSndFUA?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Research",
-   "t": "Infrastructure needed for e-scooter safety",
-   "src": "The University of North Carolina at Chapel Hill",
-   "d": "2026-12-15T08:00:00Z",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aLWlXMF9zdFhJWnhSUEZzLWZWSWpLVHRuS21oclhiM3dGSnZoYTliSUUwbDEwNnZlZW1hdmJ3ZDVQRnJueWY1OXZNLWRHOWdicXBqMENTVkM2U0VEWjJ3VWtvc3N5LVFSSTF1Zi1VZnlmT05yQWRKNUJ2YUg?oc=5",
    "img": ""
   }
  ]
