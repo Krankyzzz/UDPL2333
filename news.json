@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:12:48Z",
+ "updated": "2026-12-26T00:48:52Z",
  "items": [
   {
    "cat": "News",
@@ -67,6 +67,14 @@
   },
   {
    "cat": "Malaysia",
+   "t": "The public transportation dystopia",
+   "src": "Malay Mail",
+   "d": "2026-12-17T08:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeVJFalRVNGdKY0NNMUZJSHlBOHdabm5lOENhMXBGWjV1SzdhQ3pYN1p1dVk0TXd3VWZxcGVXcnhmRjV6cFQzV3JSa2dDTWR6SVZWbzhRd0JGVDFjdUg1TkZUYjNPVkcwdUtqZDdlVnpOSmlKRE9VMHNBcUV4RU5HYjJvbTBRTG5ERFdVUzZLVHVmTGVydFHSAZsBQVVfeXFMTXpqajRMbTZ1X2ZLWEthN0EzMUNhNGJQbl9xa0dXcjc2U3A1X1VISXJ3dEYtX2xPQ2ZUZ2lVZTZxV2htNGpCdEdQTEF1S0Y5QUxiUmVkNEs0NFdpZTBOQzdPdzg3WU05ODlJbVVoSDBvVDcyVW5DdjhoUU1xUjJjZG9CSUl1SERjQ2hxT0s0YkRjV25yS01QRUU2TWM?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Malaysia",
    "t": "Open payment system for Klang Valley public transport delayed after failed tender – Loke",
    "src": "The Sun Malaysia",
    "d": "2026-12-14T12:23:28Z",
@@ -90,11 +98,19 @@
    "img": ""
   },
   {
-   "cat": "Malaysia",
-   "t": "Malaysia Book of Records recognises LRT3 Shah Alam Line as country's first smart, sustainable rail system",
-   "src": "Paul Tan's Automotive News",
-   "d": "2026-12-14T08:00:00Z",
-   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd2dIYmRIcG5pam9lNUtqelAyNklMSHVVR2poM0Uxd2ZlQzJxU2tGSk1HekptUmxIbzdfcVRyQ05NWDJQTTBET2xEMUtlWkxtbktFd1pzbzJBUXZqSW14STJTYTVYaDhzUWNFWXdySFdNM2ZDOUlyRkRFZXNSclJTeXFBcFI1MUxubXhadG55emt5c21mRmhpNWduSzZFc2YtMTl4bmswUjVLVUJROU9JYTRpQktvbHRPY19JRUdkVlVoTEVZWDRwVDQzR3BpS2k0?oc=5",
+   "cat": "Research",
+   "t": "Misconceptions about transport are an effective lobby",
+   "src": "Transport & Environment",
+   "d": "2026-12-15T08:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUtnUWZIaGpfQnF4UGx0T29sZHl1OFI1UzZpSlZaTGlxUFpVRGNWdlpqR1lHQWJqM2o2MjJLSkI0UEZmZnBybnJ6Q0dIY19pXzdxSk8tVVZYUHBSUS1odGlKN3NDV0ZJSjdHLWpPVjBUVWlnNlExdXRrZGIteS1qRVpuS2lXVzdJeERjaWNtSGdqVURFVkFuTmNMWDZSbEZl?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Research",
+   "t": "Modeling pedestrian crash severity with spatial heterogeneity using a hybrid XGBoost-SHAP and random parameters logit approach",
+   "src": "Nature",
+   "d": "2026-12-21T14:11:03Z",
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oeXVUQTMzS1VrZHpSdXhLM0NNbDQ0dTN1d25VYUViUnlyT2JncVNPTVczZDJXYlllc1NHYjBNaDVTa2FLMmNuQTUxRV81aUlQdGZJS2NESzJ0RzduNlNR?oc=5",
    "img": ""
   },
   {
@@ -107,22 +123,6 @@
   },
   {
    "cat": "Research",
-   "t": "Typeface choice affects how quickly, accurately drivers read in-car screens",
-   "src": "Tech Xplore",
-   "d": "2026-12-18T12:50:01Z",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWXIzcUF5bmtZNHB3MFVfNXFlU2J0d3psYTVYSDFJbGRRVnlyRmpMdnRicFIweGpPSUlBRlNfVlVrZ0tBcGpzRmhpdG9NR0l1emJTaktvNGtTeU12Vy1Qb0lWWTZOV0cyX0xZMEhpMzNsY2I4blQwSVRtYmRfYWFmY0ltcFhvdTNORzFR?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Research",
-   "t": "Rocketroll: nuclear-electric spacecraft study",
-   "src": "ESA",
-   "d": "2026-12-18T04:48:11Z",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1A5RE9mcXZya1ZjQmF0Y3ozd2t0ODdDSi1KRVpBUF84WHF2d0U0bEpab3gwaDY1Q3pPRjEwVHdXbGhZSjJMUUlwSUVTNmEwdks0UDRkb2hXVllPdXB5RmI3d1JUMzBTVlRCT044S1lnZ1FBZDg2NlQ3SE9ac3JRSUNqQzhYcnNrY0d6M3QwelFqdTNVbkRYU0EwZ2tKVXFEM21PVzJWc3hUVURHdldZOHNxZkRPeEYxaEVOSGp1T1Z6ajNjQUxpdzZ5MDdLb0o4UWdkbURTZjVsczFLSndFUA?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Research",
    "t": "Infrastructure needed for e-scooter safety",
    "src": "The University of North Carolina at Chapel Hill",
    "d": "2026-12-15T08:00:00Z",
@@ -131,18 +131,18 @@
   },
   {
    "cat": "Research",
-   "t": "Addressing Nonlinearities and Torque Ripple in Electric Transport",
-   "src": "AZoM",
-   "d": "2026-12-23T07:11:00Z",
-   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VM1FOT2piNDlhTUFYZDRCZmN3NWNVZjJZWHlrTzJ0U2NXWHVfUWxTYzktbktfSDM5bWx3TE9uMm5EMXpzT1lQbGV6R1h6RFJxMGY4SDJn?oc=5",
+   "t": "Rare genetic disorder research reveals new insights into cellular transport system - News-Medical",
+   "src": "News-Medical",
+   "d": "2026-12-14T08:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUGp3a0ZkZGJxV2NuY1ZhaTlYTmRkV0xzTUtVWS1iaFZuTWZ4N19Ka0xUbzdPODVTa1hQMVo5c3NtMjdYZmQxbHZrRHpuYlNhbmdGdU1DNFFzVlNJUWNybjhuWTdQY05PeDJrN0xDMDlUS0pLRVJFanhtTkJYTkNkaUdZODdVZ3lobWxvV3JHTDkxNVd3U3ZsLVpUanRjTFF0RVROd29MdjdDdHkwUWd4c1JodmU4dWdob21pN2lVLXB4bWljZXk2S0ZB?oc=5",
    "img": ""
   },
   {
    "cat": "Research",
-   "t": "Study Explores Barriers to Colorectal Cancer Screening Among Black Immigrants",
-   "src": "Johns Hopkins Medicine",
-   "d": "2026-12-16T17:42:57Z",
-   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUEhXc0xGTW1mX1JNOGthZF85T1NIM0l1VGs4MUxNbHRiVjZ2RC0zb0kzVWtjNEp0dzcxS0oyTVIzOTlpdUoyVTlZb3NXQ2NqVUFSSlFDVXJYVXp2VUpiVDNkNXF0VkhZdUVpMWpVWlUzajE5Yng1NllQTDVXR09ZQkJPTi1ab3N3WTBrQzlfWUItMVVmWlotZWhqeWNMQV9UNHpya2Joc0VSbVRYYlM0N0RVbjlpSVJfeHJlTG4yNTMtb1dxYktDeGJ3bVJuRk1teWV1amNSdDJZOTFMRkE?oc=5",
+   "t": "Canada and India sign mobility pact as Modi backs branch campuses",
+   "src": "The PIE News",
+   "d": "2026-12-17T08:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkY1OGZmVV9TSnU2UTNVdEdSeEVFOHcwdUVQbHNEZ3B1Q2N0a2Y4WUo0WWw1VVIwbkhfdVlTaVIyZ3UwUHI1ekRvVjJxUmlCdjk4RU1CZWpzd1hHX1FvbFh5el9MSE5zcFNzNVA0UEYzY2hlbXkyYWdXOEtyQWdQZVpfYU40c1NfLUFOM3lyRFpsX28?oc=5",
    "img": ""
   }
  ]
