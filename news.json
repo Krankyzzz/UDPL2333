@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-28T00:30:01Z",
+ "updated": "2026-12-28T10:44:36Z",
  "items": [
-  {
-   "cat": "News",
-   "t": "Nga eyes China’s urban planning model for Malaysia",
-   "src": "The Edge Malaysia",
-   "d": "2026-12-14T08:00:00Z",
-   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KTHlOSFlKMXgtWlVGWUZzaWVCNVoxSTVjMllsS0NNMkxVTUo1aElOU2Z5M1h4N0RRQzc4cjk0X2lvaUpfajZtYjBDZzBhcjJs?oc=5",
-   "img": ""
-  },
   {
    "cat": "News",
    "t": "WFEO International Conference on Sustainable Transport Engineering",
@@ -19,10 +11,10 @@
   },
   {
    "cat": "News",
-   "t": "Govt plans to draw on China's experience in urban planning for TOD development, says Housing Minister",
-   "src": "The Star",
-   "d": "2026-12-14T08:00:00Z",
-   "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcWl0MUdBV2VPcmpBS0FaMTd6S0RONFNXa1hsbUVrbHJubWpna1ZqQl85Wnl2aU9xVDRSSmVGTzhtVjlrY2hlekFuQ3VpeklDY1g4ZWc2NmpqY3pVR1dXNGViQmczZFNvZ1FLeGhpQmxwUGtUcG9yVDVCWjlpZzNSTkdubzR4WUpDWWVQcjRfWndNNFlOUnJ0c3JEb3pCMlNHUU1aMGVkTXVia1Nua1pwMDNtbnFpQU5zWG4zN1I0MkZxQ1ZPQy11RkdWLUNERDY3bEdqbkMzbDVUcnE2WGpvU0o1TUZGdUU?oc=5",
+   "t": "Sabah Needs a Transport Master Plan That Delivers Economic Development",
+   "src": "Jesselton Times",
+   "d": "2026-12-25T11:18:48Z",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV2VESUN0ZC1NSmhoT1kyNEtfMkhwUnRuRUY5YzYtSVd2b1piUWRNd2YxZnVrWXhma3NyVldrcWdqa1REVlBLcjQ5T1NSRldmbmhORFQtRklBSllZY3pfZ1Q1bld1MFdhZ282TEM1NkQ1Tjl0N1pyUEQtX0pqV04ydTh2emo4NTNqWlZiWnNqR1RVZXI0eWxfeVdzaXZVcDRCVG85Mk5OR09BdFZPdUHSAbMBQVVfeXFMTmJSNE1LamIxZkFIRTFYNTBvRGtnSUFwYmZKcmdyYXBVNkctTzFZQUNkejRYakl0ekNCNGVBajlIVVhWVmF5VmZxWGhxOWRQWTRkcm50S0tmcEN3MFNGZGVsZlVWbUtlcWoxb2RuTVhQU3lBdDNrOTR4Sm1wVlI3UGNVUElmTnFfMDhiRlZqODhiZ0ZJbWtWQXRJZVE4NnRrbEMtTjZXZ0tBVU5ReWt1eGJaM0k?oc=5",
    "img": ""
   },
   {
@@ -35,10 +27,10 @@
   },
   {
    "cat": "News",
-   "t": "Better pedestrian, bike paths to LRT stations planned in Subang Jaya",
+   "t": "Traffic paralysis for Klang Valley within five years?",
    "src": "Newswav",
-   "d": "2026-12-26T01:00:02Z",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdEVCcjZ6OUxEU3A2VlE4MzRjb3BDajlmMks2M0FtcjBCdHVROXhZY2x1YkhjLUthQm9LRGNubG5ZNUhIbzFWUmtaV21EV2lPbnVMSjNIc0t0a1Fyb0xuSllCQlFuRnNVcEpSTEtCMHM3MmR4MGxSa2J1WVEyMkN5NjJjb1ZPczFNVlVtcExhU3BpRk83SnF3LVd2cDlCeEIzYTNqbk05Ukkxei1l?oc=5",
+   "d": "2026-12-28T06:32:00Z",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRkdUNlEzVEhpeFpFakM3ekRHWXc2NlJEa3ZfNGlRRXJyazNTODZQT180a05oNVc3ODE1T21EMm1sME5KUVRjc3lVRG05bHh0aGFiMEV4elRodG5rRmRodmZrTUFVVkx0MVlsSWlwTmZjYUxzUDQ3andyMTd2alg4Q3ZlajdFOXpSXzRvejItRlhBemZzNWRFVg?oc=5",
    "img": ""
   },
   {
@@ -47,6 +39,14 @@
    "src": "The Hindu",
    "d": "2026-12-18T08:00:00Z",
    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNazZ6bEpqRjk1OE0xY21oZkROZ1A5QTJBNXlmZnVMQWdWdzlQRXMtZEJSeHBYOWlGLVlsQjhKY1IyQ0xoazFBNExQREVpS3lMaXVSaU5JTkY5VG1OVWhsTFFQMDdGQ25ZYUU1OGdkd2tnWkpIVFBrUDNrQzY0QTNHMFg0QlhTQjQ5VU5aSjZUOGFjd21JU0M5YTBtVnQ0OXFldlFBZDZzU3V3YkxjbkhxS1ctRS1lLU4tQkZhY0Z6M2R5VGhvRnR1VDcwNWNzUVR20gHXAUFVX3lxTE1ZWS00OE02SXdvWXBOempOTDgwSDdpeEZMMFljRnNZMzk2bTJCYXo0bmppdjdKRUctRlpWaW5SZjN6V3kwcXhhRmtBcVk2enJ1eVZJOGdvUk8yUkktell4eU45U0xSakJSbWJoZFNZUTU5QzVPRl9aR0RNdGVtQk5pWkozd1lkU2Eyelh6dzhLM3ZMLXVFTEs2Mll0ZmU4ZjlvZ0VUdkhTeGlwSUFDZ2VKcXhISVdvUVFHSDQ3c3lRX2ptVndSQ190TlR6dERzdjZRVjZoYmVr?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "News",
+   "t": "PACT-Digi-PULSE: Partnering for Advancing Carbon-Neutral Transitions Using Digital Twin Based Planning for Urban Living and Sustainable Environment for the city of Thoothukudi",
+   "src": "TERI",
+   "d": "2026-12-15T08:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTG5wQW9RT09yWHNmUHR3RDRlQXVnNzJ3Zm14R3EwSkNSUVBNX1hMMHZDNEZMYk41NFhIV0hFc3VDSld1aFJDX2JzeENRcUJYNXVFRVZpajR1QnNjYTdISllFV1JZeU9CcGExYmFwNVV1UHVTeUdCMmJJdzZpYk9qWG40NDdYR0liZGd3T0RPZ2lKeEMyNDBsTWVaY0Z1QjUta0Z2WkJCVlV4ZVlIYnkweWlMeHpsbHZxMlVN?oc=5",
    "img": ""
   },
   {
@@ -63,6 +63,14 @@
    "src": "The Vibes",
    "d": "2026-12-25T09:00:00Z",
    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWUZ1bFVKbElJTUxhYUhLbHY5bFZQS0tyd2ZyWGVVT01tOVE4RmxidDVfNGJGeUMxNm04bkhuNnFGX2ZuX0VBUlNZT3hQM2xqLUZjR1I4Y0ZZLTJmaDhKcE1jZU1NbG5NQ0F1X0VWYTNKLURPaUQtX1gyS2Zibzk2TGh1QWlhRlBZdnU1UHB4V0kxTUNfN1B4VE9NSnRVU3N0eW5RbmQwMkh5cFdqRmNFdkVobTdMTEYyeGRjTEJVTHc?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Malaysia",
+   "t": "Rapid KL extends rail, bus services for New Year's Eve",
+   "src": "NST Online",
+   "d": "2026-12-26T03:30:00Z",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeG1jRjRubldlanp0X2FjMGNFVUFKUTNvVnNBa2dTZkVOTVlmWUpaajg4QmYydnp5cGkxeTVsVlBUaE5udnBpclFxc1JFNmZBenc1Qk9EYnkyMFVCY2ZWZkdudlJzajNtYnNxeDc2b0luRWFqaDFON0E4MXhKeFJaQkkxYS1FU0ZBbDRSV19PZU8wM0ZuWmdFUElzYVJfaXE50gGmAUFVX3lxTE5nWk1Ea1k3b0ppNUJTQ2ZNOEJzRGo5RlJkX3hwVlJfNFUzd0JHQ1N4X3MtOExKYlZMQ3NwZU9TZ1o5b0dWNlhURmg4VG5GZjhOa2JGaW00WURQQ0lWdjM5dDNqandRVHlLSW5YSVVkRm03NFJ0VnlPZTFPX0N5U0Z6UHVGQ2dnZmd6M1FfTUpuczlXMXpSWUZsNDJlS1lLVC02RERsa3c?oc=5",
    "img": ""
   },
   {
@@ -90,14 +98,6 @@
    "img": ""
   },
   {
-   "cat": "Malaysia",
-   "t": "WBS: Women-friendly public transport must ensure comprehensive safety",
-   "src": "Newswav",
-   "d": "2026-12-27T01:00:01Z",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM0NuYl83blRFU19KUF9iTXNjWTFDOWF6WUZmdWxwMDBJbWpyamZIVndBZF9WcDgtV0x1cWkxV0VXVEtraWdrek1KWWpETGNEbTV5ekxOaWV6Ri1ZbG9RWWtuR1E4WXh3NlhnR1VlTG45bXRhYVdBZl9RWkMyTmZaZDNaOVRkeGpyUng3LXZBT0dBZUhsbEU0SDNhcl9pUG9VN0VEcS0zOE1GdEZIcnc?oc=5",
-   "img": ""
-  },
-  {
    "cat": "Research",
    "t": "Transport - UNEP",
    "src": "UNEP - UN Environment Programme",
@@ -111,14 +111,6 @@
    "src": "mntransportationresearch.org",
    "d": "2026-12-22T15:30:00Z",
    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wMUJ2TGo0dkZiamtCQk90SE1LeEJyczJWVjRuZ2NNYUQ2VlpEaU1zZE1jTENKczRoSlBzeUQ4aklUVUExdHVSME8xMWpVV0VuSUtQT2o2TklwRy11NmlnTC1qQlJXcnM?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Research",
-   "t": "Modeling pedestrian crash severity with spatial heterogeneity using a hybrid XGBoost-SHAP and random parameters logit approach",
-   "src": "Nature",
-   "d": "2026-12-21T14:11:03Z",
-   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oeXVUQTMzS1VrZHpSdXhLM0NNbDQ0dTN1d25VYUViUnlyT2JncVNPTVczZDJXYlllc1NHYjBNaDVTa2FLMmNuQTUxRV81aUlQdGZJS2NESzJ0RzduNlNR?oc=5",
    "img": ""
   },
   {
@@ -143,6 +135,14 @@
    "src": "AZoM",
    "d": "2026-12-23T07:11:00Z",
    "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VM1FOT2piNDlhTUFYZDRCZmN3NWNVZjJZWHlrTzJ0U2NXWHVfUWxTYzktbktfSDM5bWx3TE9uMm5EMXpzT1lQbGV6R1h6RFJxMGY4SDJn?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Research",
+   "t": "Study Explores Barriers to Colorectal Cancer Screening Among Black Immigrants",
+   "src": "Johns Hopkins Medicine",
+   "d": "2026-12-16T17:42:57Z",
+   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUEhXc0xGTW1mX1JNOGthZF85T1NIM0l1VGs4MUxNbHRiVjZ2RC0zb0kzVWtjNEp0dzcxS0oyTVIzOTlpdUoyVTlZb3NXQ2NqVUFSSlFDVXJYVXp2VUpiVDNkNXF0VkhZdUVpMWpVWlUzajE5Yng1NllQTDVXR09ZQkJPTi1ab3N3WTBrQzlfWUItMVVmWlotZWhqeWNMQV9UNHpya2Joc0VSbVRYYlM0N0RVbjlpSVJfeHJlTG4yNTMtb1dxYktDeGJ3bVJuRk1teWV1amNSdDJZOTFMRkE?oc=5",
    "img": ""
   }
  ]
