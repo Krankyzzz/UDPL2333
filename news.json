@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-28T10:44:36Z",
+ "updated": "2026-12-28T21:54:08Z",
  "items": [
+  {
+   "cat": "News",
+   "t": "News: More cars, greater need for better public transport",
+   "src": "CarSifu",
+   "d": "2026-12-28T17:44:29Z",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTEliRFhFbjA2N2t2ekVfRjF5Yjd6aTlLYjQwbWJfM1pjQXpaNVZsdVYyRnpqZGRoTk1rMXVDLUVFU2t4bXBfRnlOYURVbjFzdnVLcmU2cXBDLUZpTjdTNTQ4RHRURElxT2hRanZPWGJWZ3dJZ2RKRFo0X2NDdmpTUTdQOEo?oc=5",
+   "img": ""
+  },
   {
    "cat": "News",
    "t": "WFEO International Conference on Sustainable Transport Engineering",
    "src": "Welcome to the United Nations",
    "d": "2026-12-20T06:58:43Z",
    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS1IyNUMzOW9WTFExMlBpQXpWbV9hQjlwQlV3UTh0T3ZuLU8wbW9sUEZEalUyMDlreGM2aEdkbExUNFZpUThVSV9wZFctMmlxb0VQYXREWXQyZmt6ZzJoaWVmTnhzS0RCS0Z3OXV1QVVRTzNaZHR4aDY5QkRZeFFESVpOb2MzV1lRelZiRHVTRURMOE0zQ0VGQw?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "News",
-   "t": "Sabah Needs a Transport Master Plan That Delivers Economic Development",
-   "src": "Jesselton Times",
-   "d": "2026-12-25T11:18:48Z",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV2VESUN0ZC1NSmhoT1kyNEtfMkhwUnRuRUY5YzYtSVd2b1piUWRNd2YxZnVrWXhma3NyVldrcWdqa1REVlBLcjQ5T1NSRldmbmhORFQtRklBSllZY3pfZ1Q1bld1MFdhZ282TEM1NkQ1Tjl0N1pyUEQtX0pqV04ydTh2emo4NTNqWlZiWnNqR1RVZXI0eWxfeVdzaXZVcDRCVG85Mk5OR09BdFZPdUHSAbMBQVVfeXFMTmJSNE1LamIxZkFIRTFYNTBvRGtnSUFwYmZKcmdyYXBVNkctTzFZQUNkejRYakl0ekNCNGVBajlIVVhWVmF5VmZxWGhxOWRQWTRkcm50S0tmcEN3MFNGZGVsZlVWbUtlcWoxb2RuTVhQU3lBdDNrOTR4Sm1wVlI3UGNVUElmTnFfMDhiRlZqODhiZ0ZJbWtWQXRJZVE4NnRrbEMtTjZXZ0tBVU5ReWt1eGJaM0k?oc=5",
    "img": ""
   },
   {
@@ -27,10 +27,10 @@
   },
   {
    "cat": "News",
-   "t": "Traffic paralysis for Klang Valley within five years?",
+   "t": "Traffic paralysis looms for Klang Valley within five years?",
    "src": "Newswav",
-   "d": "2026-12-28T06:32:00Z",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRkdUNlEzVEhpeFpFakM3ekRHWXc2NlJEa3ZfNGlRRXJyazNTODZQT180a05oNVc3ODE1T21EMm1sME5KUVRjc3lVRG05bHh0aGFiMEV4elRodG5rRmRodmZrTUFVVkx0MVlsSWlwTmZjYUxzUDQ3andyMTd2alg4Q3ZlajdFOXpSXzRvejItRlhBemZzNWRFVg?oc=5",
+   "d": "2026-12-28T03:19:46Z",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMHh6WFFMS0RKeFMzc1JOeDdjVDZSeEVEVjhVUEFyeXFhSVRmLXppY1JVS0FENHpZNVNJSW5Lbm5Kc2FMS0RQczViME1HTXczcnJ6NUJ6T2Q2aFZpZS1XTVlscmRobEtWRFFKSGw1TkNybE9MZUFvdV9rN2poTUNUZ3pLc1lUNC1RcHdZckdUQ3hIcVRtejZaTkNKLXRpbUJP?oc=5",
    "img": ""
   },
   {
@@ -67,14 +67,6 @@
   },
   {
    "cat": "Malaysia",
-   "t": "Rapid KL extends rail, bus services for New Year's Eve",
-   "src": "NST Online",
-   "d": "2026-12-26T03:30:00Z",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeG1jRjRubldlanp0X2FjMGNFVUFKUTNvVnNBa2dTZkVOTVlmWUpaajg4QmYydnp5cGkxeTVsVlBUaE5udnBpclFxc1JFNmZBenc1Qk9EYnkyMFVCY2ZWZkdudlJzajNtYnNxeDc2b0luRWFqaDFON0E4MXhKeFJaQkkxYS1FU0ZBbDRSV19PZU8wM0ZuWmdFUElzYVJfaXE50gGmAUFVX3lxTE5nWk1Ea1k3b0ppNUJTQ2ZNOEJzRGo5RlJkX3hwVlJfNFUzd0JHQ1N4X3MtOExKYlZMQ3NwZU9TZ1o5b0dWNlhURmg4VG5GZjhOa2JGaW00WURQQ0lWdjM5dDNqandRVHlLSW5YSVVkRm03NFJ0VnlPZTFPX0N5U0Z6UHVGQ2dnZmd6M1FfTUpuczlXMXpSWUZsNDJlS1lLVC02RERsa3c?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Malaysia",
    "t": "Rapid KL extends bus, rail service operating hours for New Year's Eve",
    "src": "The Star",
    "d": "2026-12-26T03:33:00Z",
@@ -98,6 +90,14 @@
    "img": ""
   },
   {
+   "cat": "Malaysia",
+   "t": "Transit-Oriented Development in Malaysia: Buyer Checks",
+   "src": "EdgeProp",
+   "d": "2026-12-28T15:35:36Z",
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOUR4WGszX001c2RmM3VBd1pEcTJjTUVETndsSFppWWhyMnNzSHY4OXRETGtqSXVtcUVIdDU0ZDhhRTR5Vk5lQ2Y0VFVQSmhlYWsxbE51X0p0a0NkM0VtbVJBYm9IRDBkS2lBMXgyTGtiRDhxX0g5UWFyZ2RFbGRZRmxiYXJWVTZ0eG8tRTJvcUR0QlZqbFE?oc=5",
+   "img": ""
+  },
+  {
    "cat": "Research",
    "t": "Transport - UNEP",
    "src": "UNEP - UN Environment Programme",
@@ -107,10 +107,18 @@
   },
   {
    "cat": "Research",
-   "t": "citizen report",
-   "src": "mntransportationresearch.org",
+   "t": "Flying is the most energy-efficient form of transportation in the animal kingdom",
+   "src": "Canal UGR",
+   "d": "2026-12-28T10:46:14Z",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdWFHSlpmNGphek1mLU1pVmFRazVKeTRGN2hJdF9BNi16b0w4NG5jYnVyM0Z3elg0ei00N1daS2RxV0hjWTI4SXNQcGQtZG14bEJMSEk2dVZBeldSYzYzUU95VmpQeHlsRE1RU2tnODVlUFpqcXhOLU1MRG55bWZqemFPb1ZFTnFYdVFHNnJJOGRRNGw5RGJmQ0pJUkgtNUdQU1BaWmM4ck0ydjk2ZXdB?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Research",
+   "t": "New Project: Exploring Completeness and Accuracy of Driver Crash Reporting of Property Damage Only Crashes - Crossroads",
+   "src": "Crossroads - A Minnesota Transportation Research Blog",
    "d": "2026-12-22T15:30:00Z",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wMUJ2TGo0dkZiamtCQk90SE1LeEJyczJWVjRuZ2NNYUQ2VlpEaU1zZE1jTENKczRoSlBzeUQ4aklUVUExdHVSME8xMWpVV0VuSUtQT2o2TklwRy11NmlnTC1qQlJXcnM?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNTR6Q3dQOTdVTUZPM2h2NGdWNDl4VlVaMjlJX0hRc1dNTXBYb0NWeWVpdkxpNm1lcnJNOEswM1U4b2JEc1p4eHI2aDQ0QWxhNFkxZlZ2Z25VYV9aMlR1MkdJek1aWXFLTTIyMjU2WmNpVGNiYk5GVWVUSm9pQTJxVVhKQl9jYWRkN1ZRVmh4Q3NqamxxTHVSdlZ5ZENhWlczOGtudXB3RFM1RmlPdTcyZTBOUFpsSmN4ejFuSGdzb285UHJSeXF3YkNqLWxwQTk5TC1EMkJiWHgyVFY1anRRTmtTWkYwVTJyRFE?oc=5",
    "img": ""
   },
   {
@@ -135,14 +143,6 @@
    "src": "AZoM",
    "d": "2026-12-23T07:11:00Z",
    "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VM1FOT2piNDlhTUFYZDRCZmN3NWNVZjJZWHlrTzJ0U2NXWHVfUWxTYzktbktfSDM5bWx3TE9uMm5EMXpzT1lQbGV6R1h6RFJxMGY4SDJn?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Research",
-   "t": "Study Explores Barriers to Colorectal Cancer Screening Among Black Immigrants",
-   "src": "Johns Hopkins Medicine",
-   "d": "2026-12-16T17:42:57Z",
-   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUEhXc0xGTW1mX1JNOGthZF85T1NIM0l1VGs4MUxNbHRiVjZ2RC0zb0kzVWtjNEp0dzcxS0oyTVIzOTlpdUoyVTlZb3NXQ2NqVUFSSlFDVXJYVXp2VUpiVDNkNXF0VkhZdUVpMWpVWlUzajE5Yng1NllQTDVXR09ZQkJPTi1ab3N3WTBrQzlfWUItMVVmWlotZWhqeWNMQV9UNHpya2Joc0VSbVRYYlM0N0RVbjlpSVJfeHJlTG4yNTMtb1dxYktDeGJ3bVJuRk1teWV1amNSdDJZOTFMRkE?oc=5",
    "img": ""
   }
  ]
