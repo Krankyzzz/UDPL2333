@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-29T05:35:44Z",
+ "updated": "2026-12-29T14:24:19Z",
  "items": [
+  {
+   "cat": "News",
+   "t": "News: More cars, greater need for better public transport",
+   "src": "CarSifu",
+   "d": "2026-12-28T17:44:29Z",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTEliRFhFbjA2N2t2ekVfRjF5Yjd6aTlLYjQwbWJfM1pjQXpaNVZsdVYyRnpqZGRoTk1rMXVDLUVFU2t4bXBfRnlOYURVbjFzdnVLcmU2cXBDLUZpTjdTNTQ4RHRURElxT2hRanZPWGJWZ3dJZ2RKRFo0X2NDdmpTUTdQOEo?oc=5",
+   "img": ""
+  },
   {
    "cat": "News",
    "t": "Malaysia’s urban population set to hit 85% by 2040, government steps up planning",
    "src": "scoop.my",
    "d": "2026-12-29T00:42:09Z",
    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVzU1ekI4U3NyVDZoYzFXTzJfeFFSTHM5R01rdmFaVmJpUXZuYnFZUVgxcW9mM0dzeS1MRjZSSW5POV9oNTF5TkgxUmgwYjc3WkExX0JXRkNJWEVHQ0dLM2FFb1dlNUVkdHRKTHFGdzBndWZPNnhLWXZ6emkzVUt5T2NaOGJ6RV9wdmNrQ2IwNGhQNGdIVm02Mkk2YTlOVUxzR19UODR6TmdxTndRS1B4VA?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "News",
-   "t": "Experts signal alarm over rising car sales",
-   "src": "The Star",
-   "d": "2026-12-28T23:14:27Z",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNXRKMnRteFdYSEU4VS1rOXJKeF9HMmV2aFdUV0I1RlBlS09KUURXZ01ZM2Mzb3E5UGFLRXVGOFVFY1RTUXNxMnBzNVVURDkwVzRabWtfdU5YZE50ajNVQWxsR1BOZEhTTFhNOF9IQnZFeDFJYW0xM25SN2tNbFNxMVZXbmp6b3dqcmZobUFOeDM4OHhjYm9r?oc=5",
    "img": ""
   },
   {
@@ -75,6 +75,14 @@
   },
   {
    "cat": "Malaysia",
+   "t": "Selangor eyes 60% public transport use with RM24 million budget",
+   "src": "The Sun Malaysia",
+   "d": "2026-12-23T15:05:52Z",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZbndiTW92eVoxMVNxSFBZUmtpSmxyTWdhal9oYXpwTG16ZFpEYW9RSzBxdUJtNzg0TGxlS2FGTE1QajZoSS1JQXVaekdCdEtUTGZ5R2s1MHE4OGJWMU1RYlA1WVNJWHYzYkZTVThId0I2OTJKWTRsX0d5TGtVdw?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Malaysia",
    "t": "The public transportation dystopia",
    "src": "Malay Mail",
    "d": "2026-12-17T08:00:00Z",
@@ -87,14 +95,6 @@
    "src": "EdgeProp",
    "d": "2026-12-28T15:35:36Z",
    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOUR4WGszX001c2RmM3VBd1pEcTJjTUVETndsSFppWWhyMnNzSHY4OXRETGtqSXVtcUVIdDU0ZDhhRTR5Vk5lQ2Y0VFVQSmhlYWsxbE51X0p0a0NkM0VtbVJBYm9IRDBkS2lBMXgyTGtiRDhxX0g5UWFyZ2RFbGRZRmxiYXJWVTZ0eG8tRTJvcUR0QlZqbFE?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Malaysia",
-   "t": "States told to improve facilities around ECRL stations",
-   "src": "Free Malaysia Today",
-   "d": "2026-12-16T08:00:00Z",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkhFdF9mcEJhYzAxUEYzUG5ValI5LWhKQU95YjdvaUh4TWVycS1UZ19ucUYyQjVQUXBsWGdQUXhfcUFfZnIyVjFfTnhZZjYycWtjWl96M0dlbGRnUld5NnczaDdLMFJWc2E5dTBTMnVZLS0tSnhHSk5fLTJwX3hkMmpBNjUwd1FMakphdjkwNy1ON3kwS1dTWW1ZUC1KV2lBaW45eDJjZDNrbFg1bzA2dVR2eks0UQ?oc=5",
    "img": ""
   },
   {
@@ -131,18 +131,18 @@
   },
   {
    "cat": "Research",
-   "t": "Infrastructure needed for e-scooter safety",
-   "src": "The University of North Carolina at Chapel Hill",
-   "d": "2026-12-17T08:00:00Z",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aLWlXMF9zdFhJWnhSUEZzLWZWSWpLVHRuS21oclhiM3dGSnZoYTliSUUwbDEwNnZlZW1hdmJ3ZDVQRnJueWY1OXZNLWRHOWdicXBqMENTVkM2U0VEWjJ3VWtvc3N5LVFSSTF1Zi1VZnlmT05yQWRKNUJ2YUg?oc=5",
+   "t": "Addressing Nonlinearities and Torque Ripple in Electric Transport",
+   "src": "AZoM",
+   "d": "2026-12-23T07:11:00Z",
+   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VM1FOT2piNDlhTUFYZDRCZmN3NWNVZjJZWHlrTzJ0U2NXWHVfUWxTYzktbktfSDM5bWx3TE9uMm5EMXpzT1lQbGV6R1h6RFJxMGY4SDJn?oc=5",
    "img": ""
   },
   {
    "cat": "Research",
-   "t": "Rocketroll: nuclear-electric spacecraft study",
-   "src": "ESA",
-   "d": "2026-12-18T04:48:11Z",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1A5RE9mcXZya1ZjQmF0Y3ozd2t0ODdDSi1KRVpBUF84WHF2d0U0bEpab3gwaDY1Q3pPRjEwVHdXbGhZSjJMUUlwSUVTNmEwdks0UDRkb2hXVllPdXB5RmI3d1JUMzBTVlRCT044S1lnZ1FBZDg2NlQ3SE9ac3JRSUNqQzhYcnNrY0d6M3QwelFqdTNVbkRYU0EwZ2tKVXFEM21PVzJWc3hUVURHdldZOHNxZkRPeEYxaEVOSGp1T1Z6ajNjQUxpdzZ5MDdLb0o4UWdkbURTZjVsczFLSndFUA?oc=5",
+   "t": "Infrastructure needed for e-scooter safety",
+   "src": "The University of North Carolina at Chapel Hill",
+   "d": "2026-12-17T08:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aLWlXMF9zdFhJWnhSUEZzLWZWSWpLVHRuS21oclhiM3dGSnZoYTliSUUwbDEwNnZlZW1hdmJ3ZDVQRnJueWY1OXZNLWRHOWdicXBqMENTVkM2U0VEWjJ3VWtvc3N5LVFSSTF1Zi1VZnlmT05yQWRKNUJ2YUg?oc=5",
    "img": ""
   }
  ]
