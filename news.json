@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:36:02Z",
+ "updated": "2026-12-30T13:31:42Z",
  "items": [
   {
    "cat": "News",
@@ -27,14 +27,6 @@
   },
   {
    "cat": "News",
-   "t": "Experts signal alarm over rising car sales",
-   "src": "The Star",
-   "d": "2026-12-28T23:14:27Z",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNXRKMnRteFdYSEU4VS1rOXJKeF9HMmV2aFdUV0I1RlBlS09KUURXZ01ZM2Mzb3E5UGFLRXVGOFVFY1RTUXNxMnBzNVVURDkwVzRabWtfdU5YZE50ajNVQWxsR1BOZEhTTFhNOF9IQnZFeDFJYW0xM25SN2tNbFNxMVZXbmp6b3dqcmZobUFOeDM4OHhjYm9r?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "News",
    "t": "Traffic paralysis looms for Klang Valley within five years?",
    "src": "Newswav",
    "d": "2026-12-28T03:19:46Z",
@@ -43,10 +35,18 @@
   },
   {
    "cat": "News",
-   "t": "Rapid transit | Public Transportation, Urban Planning & Commuter Rail",
-   "src": "Britannica",
+   "t": "Experts call for sustainable, multimodal transport planning in Keralam",
+   "src": "The Hindu",
    "d": "2026-12-18T08:00:00Z",
-   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qdjh5Mk1ud19jLW9HaFc5Nk9KNmJaTFNlN29zOHR4cW5QTlVTSHhmRVk3ZHZ5eFJMdUltTVFqUjBzOURMVlZtaktpUm5BZEtLbDcydk5QOUhGQkhDeEZ5ZQ?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNazZ6bEpqRjk1OE0xY21oZkROZ1A5QTJBNXlmZnVMQWdWdzlQRXMtZEJSeHBYOWlGLVlsQjhKY1IyQ0xoazFBNExQREVpS3lMaXVSaU5JTkY5VG1OVWhsTFFQMDdGQ25ZYUU1OGdkd2tnWkpIVFBrUDNrQzY0QTNHMFg0QlhTQjQ5VU5aSjZUOGFjd21JU0M5YTBtVnQ0OXFldlFBZDZzU3V3YkxjbkhxS1ctRS1lLU4tQkZhY0Z6M2R5VGhvRnR1VDcwNWNzUVR20gHXAUFVX3lxTE1ZWS00OE02SXdvWXBOempOTDgwSDdpeEZMMFljRnNZMzk2bTJCYXo0bmppdjdKRUctRlpWaW5SZjN6V3kwcXhhRmtBcVk2enJ1eVZJOGdvUk8yUkktell4eU45U0xSakJSbWJoZFNZUTU5QzVPRl9aR0RNdGVtQk5pWkozd1lkU2Eyelh6dzhLM3ZMLXVFTEs2Mll0ZmU4ZjlvZ0VUdkhTeGlwSUFDZ2VKcXhISVdvUVFHSDQ3c3lRX2ptVndSQ190TlR6dERzdjZRVjZoYmVr?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "News",
+   "t": "Mass transit - New Tech, Automation, Mobility",
+   "src": "Britannica",
+   "d": "2026-12-25T08:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzNU9Gb2JKLTBRWDR1bVh2MWlpRG1uenUwQ3hCc2g1RVRTUExBd2ctOWFfQzFnQ3pwTFh5S2JBVVdpcVRWaloxUFpLNTVrMlhiV1N5Y1NpN1VpQnBaTDZpQzJSYU51M2Fpa2wtSA?oc=5",
    "img": ""
   },
   {
@@ -83,18 +83,18 @@
   },
   {
    "cat": "Malaysia",
-   "t": "Rapid KL extends rail, bus services for New Year's Eve",
-   "src": "NST Online",
-   "d": "2026-12-26T03:30:00Z",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeG1jRjRubldlanp0X2FjMGNFVUFKUTNvVnNBa2dTZkVOTVlmWUpaajg4QmYydnp5cGkxeTVsVlBUaE5udnBpclFxc1JFNmZBenc1Qk9EYnkyMFVCY2ZWZkdudlJzajNtYnNxeDc2b0luRWFqaDFON0E4MXhKeFJaQkkxYS1FU0ZBbDRSV19PZU8wM0ZuWmdFUElzYVJfaXE50gGmAUFVX3lxTE5nWk1Ea1k3b0ppNUJTQ2ZNOEJzRGo5RlJkX3hwVlJfNFUzd0JHQ1N4X3MtOExKYlZMQ3NwZU9TZ1o5b0dWNlhURmg4VG5GZjhOa2JGaW00WURQQ0lWdjM5dDNqandRVHlLSW5YSVVkRm03NFJ0VnlPZTFPX0N5U0Z6UHVGQ2dnZmd6M1FfTUpuczlXMXpSWUZsNDJlS1lLVC02RERsa3c?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Malaysia",
    "t": "The public transportation dystopia",
    "src": "Malay Mail",
    "d": "2026-12-17T08:00:00Z",
    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeVJFalRVNGdKY0NNMUZJSHlBOHdabm5lOENhMXBGWjV1SzdhQ3pYN1p1dVk0TXd3VWZxcGVXcnhmRjV6cFQzV3JSa2dDTWR6SVZWbzhRd0JGVDFjdUg1TkZUYjNPVkcwdUtqZDdlVnpOSmlKRE9VMHNBcUV4RU5HYjJvbTBRTG5ERFdVUzZLVHVmTGVydFHSAZsBQVVfeXFMTXpqajRMbTZ1X2ZLWEthN0EzMUNhNGJQbl9xa0dXcjc2U3A1X1VISXJ3dEYtX2xPQ2ZUZ2lVZTZxV2htNGpCdEdQTEF1S0Y5QUxiUmVkNEs0NFdpZTBOQzdPdzg3WU05ODlJbVVoSDBvVDcyVW5DdjhoUU1xUjJjZG9CSUl1SERjQ2hxT0s0YkRjV25yS01QRUU2TWM?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Malaysia",
+   "t": "Transit-Oriented Development in Malaysia: Buyer Checks",
+   "src": "EdgeProp",
+   "d": "2026-12-28T15:35:36Z",
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOUR4WGszX001c2RmM3VBd1pEcTJjTUVETndsSFppWWhyMnNzSHY4OXRETGtqSXVtcUVIdDU0ZDhhRTR5Vk5lQ2Y0VFVQSmhlYWsxbE51X0p0a0NkM0VtbVJBYm9IRDBkS2lBMXgyTGtiRDhxX0g5UWFyZ2RFbGRZRmxiYXJWVTZ0eG8tRTJvcUR0QlZqbFE?oc=5",
    "img": ""
   },
   {
@@ -115,14 +115,6 @@
   },
   {
    "cat": "Research",
-   "t": "Civil engineers can boost safety, protect infrastructure by improving truck parking",
-   "src": "American Society of Civil Engineers (ASCE)",
-   "d": "2026-12-19T05:29:44Z",
-   "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPeHoxckxwR0xDdDVkSHVLNDVuT25aV0NOZUFZeDc0ZTdqZkc3eGl0eFpHVHc2SVFTVVFKRHpUcmV4dW1qUWZJX2huOVpIZGtxNzZYTWJWbFJrMlJxYjAtSDhLSVFYa2NhbnFOZDd3MDhRV3NjOFFwajlvZURKZXpseVZVMHhMb1lSSjNSM1BQeUIwZlhoZUYtQXlFTFZYUklHYzdmY2pVSlVjMmtHNU5FdnFxUlNDR0VNWGZyMUpHNUFVNl8zcjZVQVJZM3hsWGZERGdmRjlkTnBqWEc1YUR2ZkkyVGZIMnA2Zng2blM5MnJEdEhScUd2eTlsay1sdw?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Research",
    "t": "Addressing Nonlinearities and Torque Ripple in Electric Transport",
    "src": "AZoM",
    "d": "2026-12-23T07:11:00Z",
@@ -131,18 +123,26 @@
   },
   {
    "cat": "Research",
-   "t": "Study Explores Barriers to Colorectal Cancer Screening Among Black Immigrants",
-   "src": "Johns Hopkins Medicine",
-   "d": "2026-12-16T08:00:00Z",
-   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUEhXc0xGTW1mX1JNOGthZF85T1NIM0l1VGs4MUxNbHRiVjZ2RC0zb0kzVWtjNEp0dzcxS0oyTVIzOTlpdUoyVTlZb3NXQ2NqVUFSSlFDVXJYVXp2VUpiVDNkNXF0VkhZdUVpMWpVWlUzajE5Yng1NllQTDVXR09ZQkJPTi1ab3N3WTBrQzlfWUItMVVmWlotZWhqeWNMQV9UNHpya2Joc0VSbVRYYlM0N0RVbjlpSVJfeHJlTG4yNTMtb1dxYktDeGJ3bVJuRk1teWV1amNSdDJZOTFMRkE?oc=5",
+   "t": "Infrastructure needed for e-scooter safety",
+   "src": "The University of North Carolina at Chapel Hill",
+   "d": "2026-12-17T08:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aLWlXMF9zdFhJWnhSUEZzLWZWSWpLVHRuS21oclhiM3dGSnZoYTliSUUwbDEwNnZlZW1hdmJ3ZDVQRnJueWY1OXZNLWRHOWdicXBqMENTVkM2U0VEWjJ3VWtvc3N5LVFSSTF1Zi1VZnlmT05yQWRKNUJ2YUg?oc=5",
    "img": ""
   },
   {
    "cat": "Research",
-   "t": "Rocketroll: nuclear-electric spacecraft study",
-   "src": "ESA",
-   "d": "2026-12-18T04:48:11Z",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1A5RE9mcXZya1ZjQmF0Y3ozd2t0ODdDSi1KRVpBUF84WHF2d0U0bEpab3gwaDY1Q3pPRjEwVHdXbGhZSjJMUUlwSUVTNmEwdks0UDRkb2hXVllPdXB5RmI3d1JUMzBTVlRCT044S1lnZ1FBZDg2NlQ3SE9ac3JRSUNqQzhYcnNrY0d6M3QwelFqdTNVbkRYU0EwZ2tKVXFEM21PVzJWc3hUVURHdldZOHNxZkRPeEYxaEVOSGp1T1Z6ajNjQUxpdzZ5MDdLb0o4UWdkbURTZjVsczFLSndFUA?oc=5",
+   "t": "Closing the gap: Strategies for improving suburban transit access",
+   "src": "Streets.mn",
+   "d": "2026-12-23T18:16:25Z",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSjlON1I3S1NQdkNPUzJBb28zQXBqTVI4TVFvTFlUWTBRY0hxYzZIMTFhbXFEZUNGR2FJb25sU1gzVm1rRzBoT1hOVDR1dFdDUnBKOGtIUFBjMWIxM3BBc0huaXlCbXVuVTFKYVVRMnNNNDNKaWlzSmhjR3k4R3huWDU5YmdoTmY3Q3QzNkh0YzNTUlk2VWFGcWpsNA?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Research",
+   "t": "Fake logins and exposed passwords: the hidden cost of building apps with AI",
+   "src": "Ynetnews",
+   "d": "2026-12-27T18:04:56Z",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RNC1GSW5MSmJESzJLNno5RDJKZXBmMW1QQy01TmlTQ0JJZ0tVYmg4SlM3R0w1cm5FRmlEcE9qa3NXelN6NnRIY2NoMEVrVmJPcmd1Y2lGdXFGbFZCaTJ6WDRIbzFWcVpMcXd0cHZB?oc=5",
    "img": ""
   }
  ]
