@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:00:04Z",
+ "updated": "2026-12-31T01:35:15Z",
  "items": [
   {
    "cat": "News",
@@ -7,14 +7,6 @@
    "src": "BusinessToday Malaysia",
    "d": "2026-12-30T04:02:25Z",
    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcU1kOVRaSHAxUjZ4ZXoyR1dXd0JTM2tORThzbS11ZlJCZFc4a2UtLWU2NHdFVkVKZVNNQ0JhTFJTWko5WFlvcGk1S2JkU09YSXZMQWl4aTlGXzhZSFhlT2xDY0cyakpOall0RHJpcEZYb0dSamljOTBXbkY1SFk5bV9XUnBhbGFheHFfUVpJcTJtT2dkTG91UUJhM1duTUxSV3NOUDZUTTEtT3JQQlM1OG5xUlZxaW41LVAxeXJ1SmdXSUJZ?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "News",
-   "t": "News: More cars, greater need for better public transport",
-   "src": "CarSifu",
-   "d": "2026-12-28T17:44:29Z",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTEliRFhFbjA2N2t2ekVfRjF5Yjd6aTlLYjQwbWJfM1pjQXpaNVZsdVYyRnpqZGRoTk1rMXVDLUVFU2t4bXBfRnlOYURVbjFzdnVLcmU2cXBDLUZpTjdTNTQ4RHRURElxT2hRanZPWGJWZ3dJZ2RKRFo0X2NDdmpTUTdQOEo?oc=5",
    "img": ""
   },
   {
@@ -50,6 +42,14 @@
    "img": ""
   },
   {
+   "cat": "News",
+   "t": "Experts call for sustainable, multimodal transport planning in Keralam",
+   "src": "The Hindu",
+   "d": "2026-12-18T08:00:00Z",
+   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNazZ6bEpqRjk1OE0xY21oZkROZ1A5QTJBNXlmZnVMQWdWdzlQRXMtZEJSeHBYOWlGLVlsQjhKY1IyQ0xoazFBNExQREVpS3lMaXVSaU5JTkY5VG1OVWhsTFFQMDdGQ25ZYUU1OGdkd2tnWkpIVFBrUDNrQzY0QTNHMFg0QlhTQjQ5VU5aSjZUOGFjd21JU0M5YTBtVnQ0OXFldlFBZDZzU3V3YkxjbkhxS1ctRS1lLU4tQkZhY0Z6M2R5VGhvRnR1VDcwNWNzUVR20gHXAUFVX3lxTE1ZWS00OE02SXdvWXBOempOTDgwSDdpeEZMMFljRnNZMzk2bTJCYXo0bmppdjdKRUctRlpWaW5SZjN6V3kwcXhhRmtBcVk2enJ1eVZJOGdvUk8yUkktell4eU45U0xSakJSbWJoZFNZUTU5QzVPRl9aR0RNdGVtQk5pWkozd1lkU2Eyelh6dzhLM3ZMLXVFTEs2Mll0ZmU4ZjlvZ0VUdkhTeGlwSUFDZ2VKcXhISVdvUVFHSDQ3c3lRX2ptVndSQ190TlR6dERzdjZRVjZoYmVr?oc=5",
+   "img": ""
+  },
+  {
    "cat": "Malaysia",
    "t": "New Year’s Eve: Rapid KL extends selected rail services until 2am, buses and BRT until 2.30am",
    "src": "Malay Mail",
@@ -75,18 +75,18 @@
   },
   {
    "cat": "Malaysia",
-   "t": "Transit-Oriented Development in Malaysia: Buyer Checks",
-   "src": "EdgeProp",
-   "d": "2026-12-28T15:35:36Z",
-   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOUR4WGszX001c2RmM3VBd1pEcTJjTUVETndsSFppWWhyMnNzSHY4OXRETGtqSXVtcUVIdDU0ZDhhRTR5Vk5lQ2Y0VFVQSmhlYWsxbE51X0p0a0NkM0VtbVJBYm9IRDBkS2lBMXgyTGtiRDhxX0g5UWFyZ2RFbGRZRmxiYXJWVTZ0eG8tRTJvcUR0QlZqbFE?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Malaysia",
    "t": "Rapid KL extends rail, bus services for New Year's Eve",
    "src": "NST Online",
    "d": "2026-12-26T03:30:00Z",
    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeG1jRjRubldlanp0X2FjMGNFVUFKUTNvVnNBa2dTZkVOTVlmWUpaajg4QmYydnp5cGkxeTVsVlBUaE5udnBpclFxc1JFNmZBenc1Qk9EYnkyMFVCY2ZWZkdudlJzajNtYnNxeDc2b0luRWFqaDFON0E4MXhKeFJaQkkxYS1FU0ZBbDRSV19PZU8wM0ZuWmdFUElzYVJfaXE50gGmAUFVX3lxTE5nWk1Ea1k3b0ppNUJTQ2ZNOEJzRGo5RlJkX3hwVlJfNFUzd0JHQ1N4X3MtOExKYlZMQ3NwZU9TZ1o5b0dWNlhURmg4VG5GZjhOa2JGaW00WURQQ0lWdjM5dDNqandRVHlLSW5YSVVkRm03NFJ0VnlPZTFPX0N5U0Z6UHVGQ2dnZmd6M1FfTUpuczlXMXpSWUZsNDJlS1lLVC02RERsa3c?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Malaysia",
+   "t": "Transit-Oriented Development in Malaysia: Buyer Checks",
+   "src": "EdgeProp",
+   "d": "2026-12-28T15:35:36Z",
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOUR4WGszX001c2RmM3VBd1pEcTJjTUVETndsSFppWWhyMnNzSHY4OXRETGtqSXVtcUVIdDU0ZDhhRTR5Vk5lQ2Y0VFVQSmhlYWsxbE51X0p0a0NkM0VtbVJBYm9IRDBkS2lBMXgyTGtiRDhxX0g5UWFyZ2RFbGRZRmxiYXJWVTZ0eG8tRTJvcUR0QlZqbFE?oc=5",
    "img": ""
   },
   {
@@ -123,18 +123,18 @@
   },
   {
    "cat": "Research",
-   "t": "Rocketroll: nuclear-electric spacecraft study",
-   "src": "ESA",
-   "d": "2026-12-18T04:48:11Z",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1A5RE9mcXZya1ZjQmF0Y3ozd2t0ODdDSi1KRVpBUF84WHF2d0U0bEpab3gwaDY1Q3pPRjEwVHdXbGhZSjJMUUlwSUVTNmEwdks0UDRkb2hXVllPdXB5RmI3d1JUMzBTVlRCT044S1lnZ1FBZDg2NlQ3SE9ac3JRSUNqQzhYcnNrY0d6M3QwelFqdTNVbkRYU0EwZ2tKVXFEM21PVzJWc3hUVURHdldZOHNxZkRPeEYxaEVOSGp1T1Z6ajNjQUxpdzZ5MDdLb0o4UWdkbURTZjVsczFLSndFUA?oc=5",
-   "img": ""
-  },
-  {
-   "cat": "Research",
    "t": "Infrastructure needed for e-scooter safety",
    "src": "The University of North Carolina at Chapel Hill",
    "d": "2026-12-17T08:00:00Z",
    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aLWlXMF9zdFhJWnhSUEZzLWZWSWpLVHRuS21oclhiM3dGSnZoYTliSUUwbDEwNnZlZW1hdmJ3ZDVQRnJueWY1OXZNLWRHOWdicXBqMENTVkM2U0VEWjJ3VWtvc3N5LVFSSTF1Zi1VZnlmT05yQWRKNUJ2YUg?oc=5",
+   "img": ""
+  },
+  {
+   "cat": "Research",
+   "t": "Life sciences",
+   "src": "ESA",
+   "d": "2026-12-30T08:37:58Z",
+   "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPNDZpYWxwWTRWdnUtdWg1XzM5Vks3X0wzNE4wbzU0Tk5CWVBGQmtubmpuM1FwUFh6WVdiOHBaRXd3WTByYXpuV3lRSmJhaGtKbDc4ZWpYQWo?oc=5",
    "img": ""
   },
   {
